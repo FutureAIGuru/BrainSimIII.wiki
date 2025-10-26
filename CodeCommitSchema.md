@@ -1,5 +1,3 @@
-# CodeCommitSchema
-
 Helpful for the automated creation of the (visual) history of BrainSim.
 
 Used for [SoftwareVersion](SoftwareVersion.md).
