@@ -1,1 +1,1 @@
-For the time being: [SoftwareCompilation](SoftwareCompilation.md).
+For the time being: [[SoftwareCompilation]].
