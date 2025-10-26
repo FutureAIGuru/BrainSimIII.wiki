@@ -1,6 +1,6 @@
-[BlockDiagram1](.img/BrainSimIII-Block-Diagram-2048x1152.webp)
+![BlockDiagram1](.img/BrainSimIII-Block-Diagram-2048x1152.webp)
 
-[BlockDiagram2](.img/Brain-Sim-diagram-2.webp)
+![BlockDiagram2](.img/Brain-Sim-diagram-2.webp)
 
 > At its heart is the Universal Knowledge Store, a central hub where concepts, relationships, and rules come together, surrounded by modules for language, vision, and action. By connecting these modules through a unified graph of knowledge, we can begin to see how software can move beyond isolated tasks and toward something much closer to real brain-like intelligence.
 > 
