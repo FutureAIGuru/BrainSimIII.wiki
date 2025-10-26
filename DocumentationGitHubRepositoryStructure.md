@@ -1,5 +1,3 @@
-# DocumentationGitHubRepositoryStructure
-
 **./Docs/**
 
 // Output-Direcory of build up documentation from a static site generator (SSG) ('MkDocs' atm).

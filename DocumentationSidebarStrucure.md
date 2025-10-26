@@ -1,5 +1,3 @@
-# DocumentationSidebarStrucure
-
 > - Area
 > - AreaThing
 

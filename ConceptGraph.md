@@ -1,5 +1,3 @@
-# ConceptGraph
-
 The Brain as a Graph
 
 > If we step back, we find that there is only one structure that could possibly organize this flood of signals into thought. And that's a mathematical graph. A graph is a set of nodes connected by edges. In the brain, the nodes are clusters of neurons and the edges are the many synapses linking them. The graph may sound like a mathematical abstraction, but in reality it's the most natural explanation. It's the only way the brain can represent what we so clearly observe in everyday human behavior.

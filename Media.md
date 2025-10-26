@@ -1,5 +1,3 @@
-# Media
-
 - Book ([https://futureaisociety.org/resources/books/](https://futureaisociety.org/resources/books/))
     - Will Computers Revolt? : Preparing for the Future of Artificial Intelligence
     - Brain Simulator II : Manual for Creating Artificial General Intelligence

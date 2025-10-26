@@ -1,5 +1,3 @@
-# DifferenceLearningMachineVsHuman
-
 > For artificial intelligence, learning usually means adjusting weights inside a neural network model for a better fit to a data set. For humans, learning means building a flexible internal model of the world, a graph of interconnected concepts, rules, facts, and experiences. These are not the same thing, and the differences explain why today's AI is powerful but still far from human intelligence.
 
 * Source: 2025-09-16 Machine Learning vs Human Learning： They’re Not the Same

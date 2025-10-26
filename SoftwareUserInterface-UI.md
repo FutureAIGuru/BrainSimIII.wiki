@@ -1,5 +1,3 @@
-# SoftwareUserInterface (UI)
-
 > Unique to The Brain Simulator II is the user interface as described in Chapter 7. You can examine and modify a neuron network while it is operating to design useful functionality. You can add or modify synapses and neuron parameters on-the-fly. And once created, neural circuits can be repeated, moved, saved, edited…anything you need.
 >
 > * Source: Brain Simulator II _ The Guide - Charles Simon

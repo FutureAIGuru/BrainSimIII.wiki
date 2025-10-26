@@ -1,5 +1,3 @@
-# DocumentationBuild
-
 At the moment MkDocs ist startet manually to build the files ([DocumentationFormat](DocumentationFormat.md)).
 
 # Parts

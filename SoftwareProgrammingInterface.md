@@ -1,5 +1,3 @@
-# SoftwareProgrammingInterface
-
 The Programming Interface
 
 > Chapter 8 gives an overview of the programming interface. It explains how you might approach writing your own neuron models or Modules but details are left to the source code. Also, as the Brain Simulator is an open-source project, programmers are encouraged to add capabilities to the underlying user interface and Neuron Engine.

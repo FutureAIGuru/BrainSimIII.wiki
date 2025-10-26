@@ -1,5 +1,3 @@
-# ConceptNetworks
-
 > The combination of neurons and synapses forms a “network” that might perform some interesting or useful function. Every neuron and synapse within the network has some specific state depending on its model (as described previously) which defines what will happen next.
 > 
 > Networks can be saved to files and restored for future computation. At present, the complete state of the network is stored in an XML file (a standard document file format) which can be examined with any basic text editor like Notepad. When the file is reloaded, the processing can continue exactly where it left off when the file was saved.

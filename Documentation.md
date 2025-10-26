@@ -1,5 +1,3 @@
-# Documentation
-
 The Goal would be to have every relevant thing findable here. And possably have either text, media or a link for more information.
 
 ## For work on the Documentation

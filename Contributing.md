@@ -1,5 +1,3 @@
-# Contributing
-
 - Discussion
 - Donation
 - Cooperation

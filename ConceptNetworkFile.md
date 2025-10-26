@@ -1,5 +1,3 @@
-# ConceptNetworkFile
-
 Network File Content.
 
 > There is no need to know the internal structure of a network XML file, but knowing what information is included sheds some light on the information necessary for Brain Simulator operation. If you are familiar with the format of XML files, you’ll find fairly straightforward content.

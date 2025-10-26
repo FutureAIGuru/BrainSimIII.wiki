@@ -1,5 +1,3 @@
-# DocumentationFormat
-
 Markdown (.md) to HTML.
 	(with MkDocs)
 

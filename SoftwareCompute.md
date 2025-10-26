@@ -1,5 +1,3 @@
-# SoftwareCompute
-
 ## Storage
 
 ## Processing

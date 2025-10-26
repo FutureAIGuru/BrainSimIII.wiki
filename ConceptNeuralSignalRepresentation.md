@@ -1,5 +1,3 @@
-# ConceptNeuralSignalRepresentation
-
 Neural Signal Representation.
 
 > How can they represent meaning? How can they carry information? Let's look at the simplest idea that a neural signal might represent a value. If we are restricted to spikes traveling along axons, there are only a few plausible ways to represent a value.

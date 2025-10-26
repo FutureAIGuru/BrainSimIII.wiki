@@ -1,5 +1,3 @@
-# ConceptNeuronFrequency
-
 Sensory signals which arrive at the brain contain information in the form of the **spiking rate**. Whether it is color, sound intensity, touch, etc., the stronger the sense, the faster the relevant neuron will be spiking.
 The stronger the sense, the faster the relevant neuron will be spiking.
 

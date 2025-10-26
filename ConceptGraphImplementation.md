@@ -1,5 +1,3 @@
-# ConceptGraphImplementation
-
 Implementing a Knowledge Graph with Neurons
 
 > In this video I'll demonstrate something you haven't seen anywhere else. An information graph implemented with biologically modeled neurons. These demonstrations reveal how a network of simple simulated neurons can store and retrieve knowledge in a way that mirrors how our own brains might work.

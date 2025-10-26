@@ -1,5 +1,3 @@
-# ConceptNeuronModelLeakyIntegrateAndFire
-
 Leaky Integrate and Fire Neuron Model
 
 > The idealized neuron of the [ConceptNeuronModelIntegrateAndFire](ConceptNeuronModelIntegrateAndFire.md) will store its internal charge value indefinitely. In the real world, charge leaks away at some rate, and in neurons, leakage can be significant. This leads to an extension to the model, Leaky Integrated and Fire (LIF).

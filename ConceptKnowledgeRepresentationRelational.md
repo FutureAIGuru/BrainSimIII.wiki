@@ -1,5 +1,3 @@
-# ConceptKnowledgeRepresentationRelational
-
 Representing Relational Knowledge
 
 > Let's start out with my favorite simple example of a bit of information. Fido is a dog. Fido is a dog is a particularly useful example because it checks all the right boxes. We know your brain can store this kind of fact. People learn and recall such relationships quickly and effortlessly. Yet despite its simplicity, it's surprisingly complex under the hood.

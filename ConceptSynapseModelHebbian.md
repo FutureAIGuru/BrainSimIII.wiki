@@ -1,5 +1,3 @@
-# ConceptSynapseModelHebbian
-
 Hebbian Synapse Model
 
 > Thus far, the models have relied on synapses that have fixed weights but there is ample evidence for synaptic plasticity. This opens the door to the memory mechanism where information is stored in the weights of synapses (described below).

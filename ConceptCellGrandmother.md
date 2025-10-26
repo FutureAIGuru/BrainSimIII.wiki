@@ -1,5 +1,3 @@
-# ConceptCellGrandmother
-
 The Grandmother Cell Debate
 
 > Before I let you go, I'd like to address one elephant in the room, which I've heard as an objection to this entire approach to knowledge representation. The idea that your brain might contain individual neurons with specific meanings, which was first coined as grandmother cells. The idea is that you have individual neurons, which represent your grandmother or FIDO or dogs in general. These neurons would fire when you see your grandmother or FIDO and perhaps if we stimulated these neurons, your memory of your grandmother would be brought to mind. The problem, neurologists have been probing around in brains for decades and in general, no grandmother cells have been found.

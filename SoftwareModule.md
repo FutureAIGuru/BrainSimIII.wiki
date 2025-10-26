@@ -1,5 +1,3 @@
-# SoftwareModule
-
 API documentaion. Respectively here or "SoftwareModule" in/on its own website-tab?
 
 > “Modules” form a key component of The Brain Simulator II, as explained in Chapter 6. It doesn’t take much experimentation to learn that many functions which we presume to be simple are, in fact, difficult to implement in biological neurons. Enter the Module, which allows programmers to create custom computer code for any cluster of neurons.

@@ -1,5 +1,3 @@
-# ConceptMemoryMechanisms
-
 Four Memory Mechanisms.
 
 > I see four ways that neurons can store information and others may come to light. I have already touched on one method of using neurons to store bits of information by firing continuously, and here I add three more. Because of the size and varied structure within the brain, it is likely that all of these are used.

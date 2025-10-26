@@ -1,5 +1,3 @@
-# ConceptDigitalLogicInNeurons
-
 > It’s worth considering a special case where neuron values and synapse weights are restricted to represent digital circuits, to either 1 or 0. With a synapse weight of 1, any individual neuron will cause its synapse target neurons to spike and, conversely, a neuron will fire if any incoming spike is received. If you consider a neuron with multiple incoming synapses, it acts as an OR gate…it will spike if any incoming signal spikes. Likewise, a neuron that is connected to itself will spike indefinitely if it ever receives an incoming spike. Here’s where the -1 synapse comes in. Connect an incoming synapse with a weight of -1 and it will cause the neuron to stop spiking.
 > 
 > With this simple network, we’ve created a single bit of memory. The spiking state of neuron O can represent either a 1 (spiking) or a 0 (non-spiking). There are other mechanisms that offer some advantages over this one which will be discussed later.

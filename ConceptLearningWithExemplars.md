@@ -1,5 +1,3 @@
-# ConceptLearningWithExemplars
-
 > The key lies in the brain's graph structure. In this framework, each digit is linked to a set of visual exemplars. When a new input comes in, the brain looks for the closest match among its stored exemplars. If the match is good enough, the brain treats it as input as that version of the digit. If no match exists, or if the brain initially guesses wrong and is corrected, then a new exemplar is stored, so a single node representing a digit can have any number of exemplars.
 
 * Source: 2025-09-16 Machine Learning vs Human Learning： They’re Not the Same

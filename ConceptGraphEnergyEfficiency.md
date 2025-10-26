@@ -1,5 +1,3 @@
-# ConceptGraphEnergyEfficiency
-
 > Your brain uses only 20 watts of energy while an AI server farm might use a million times more. How do we account for this huge difference? And what can learning about the human brain and its graph-like information structure tell us about how to slow AI's voracious energy appetites?
 
 > Here's the important point regarding energy usage. Both of these searches scale beautifully. Why? Because each searches only a tiny portion of the graph. All the seed nodes, the initial search inputs, can be activated in parallel. Then each node fans out signals across all of its relationships simultaneously, so overall search time depends linearly on the number of hops and nothing else. Let me re-emphasize that. It doesn't matter how big the graph is or how many attributes things have, all that matters is the number of hops. And with the graph's data design with hierarchy and exceptions, a small number of hops can be guaranteed.

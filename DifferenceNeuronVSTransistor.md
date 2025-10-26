@@ -1,5 +1,3 @@
-# DifferenceNeuronVSTransistor
-
 Transistors vs. Neurons
 
 > I'll start with transistors because they're simpler. A transistor has three terminals and works by utilizing a small control signal in one terminal to control a larger signal flowing between the other two. When the control receives the right voltage, it allows electricity to flow, turning the switch on, otherwise it is off. In between, on and off, transistors can be considered to be in the analog range of continuous signals. But by ignoring these in-between levels, we consider a circuit to be digital.

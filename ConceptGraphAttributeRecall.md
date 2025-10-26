@@ -1,5 +1,3 @@
-# ConceptGraphAttributeRecall
-
 > Attribute recall, on the other hand, is what happens when you start with a known concept node like phyto and want to retrieve all its related attributes. As for legs, is a mammal, can bark, etc.
 
 > Attribute recall follows the direction of the arrow so it searches upward in the hierarchy.

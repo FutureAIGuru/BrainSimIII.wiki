@@ -1,3 +1,1 @@
-# WebsiteAspiration
-
 - Accespoint

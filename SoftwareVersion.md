@@ -1,5 +1,3 @@
-# SoftwareVersion
-
 For this: [CodeCommitSchema](CodeCommitSchema.md).
 
 ## Versioning Schema

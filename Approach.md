@@ -1,5 +1,3 @@
-# Approach
-
 - Incremental development: Creating the simplest ideas first.
 
 - Start most simple, add complexity closer to the biological if beneficial in terms of AGI functionality.

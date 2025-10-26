@@ -1,5 +1,3 @@
-# Difference
-
 > Sometimes at the beginning of a movie, you see something like: “Inspired by true events” or “Based on a true story.” Saying that “Artificial intelligence is like your brain” is a lot like that. It starts with a few facts, then the rest of the movie goes off in a different direction.
 
 * Source: Brain Simulator II _ The Guide - Charles Simon

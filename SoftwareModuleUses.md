@@ -1,5 +1,3 @@
-# SoftwareModuleUses
-
 Uses of Software Modules
 
 > Using Modules for Interfaces to the World

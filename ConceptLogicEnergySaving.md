@@ -1,5 +1,3 @@
-# ConceptLogicEnergySaving 
-
 Energy-Saving Logic with LIF Neurons.
 
 > As an alternative, with the slightly more complex LIF model, identical logic functions can be implemented with a different scheme. Instead of continuous firing representing a logic 1, let any single spike represent a 1. This is a bit more difficult to grasp but is much more biologically plausible.

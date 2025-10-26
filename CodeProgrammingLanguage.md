@@ -1,4 +1,2 @@
-# CodeProgrammingLanguage
-
 - C#
 - Python

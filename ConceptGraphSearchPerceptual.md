@@ -1,5 +1,3 @@
-# ConceptGraphSearchPerceptual
-
 > Perceptual search is what happens when you see several attributes in your visual field and you want to know what is this. The attributes might be facts like what has a collar and four legs, or they might be fragments of an image. These features form the seeds for a search for the closest matching nodes within the graph.
 
 > The perceptual search follows relationships in the reverse direction from the arrows in the graph, so it can search downwards in the inheritance hierarchy.

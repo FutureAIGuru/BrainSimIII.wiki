@@ -1,5 +1,3 @@
-# DocumentationAccess
-
 - Git
 - Github
 - Website

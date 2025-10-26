@@ -1,5 +1,3 @@
-# DocumentationDeployment
-
 **GitHub Pages**
 
 Setup atm: GitHub Pages reads the website-files from the folder "/docs/" and puts the site available/usable via a webserver. 

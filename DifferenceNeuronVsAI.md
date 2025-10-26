@@ -1,5 +1,3 @@
-# DifferenceNeuronVsAI
-
 Neurons vs. AI
 
 > Today's artificial intelligence may be inspired by the brain, but it isn't biologically grounded. It's like when a movie starts off saying inspired by true events and then goes off in whatever direction the writers and directors want. Today's artificial intelligence, particularly artificial neural networks and large language models are great, but bear virtually no relation to how our brains function.
