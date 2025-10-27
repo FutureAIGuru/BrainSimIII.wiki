@@ -25,7 +25,7 @@ C) **Compiling** the Repository "BrainSimulator"
 **RESULT**: The program will show in the foreground on your screen when the compilation is complete.
 
 
-## Optionally
+## Example Content
 
 A **preview** of some content for the UKS. Importing an example UKS-Set:
 
