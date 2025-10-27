@@ -1,3 +1,7 @@
+## GitHub Wiki
+
+Markdown (.md) atm. Other formats are possable.
+
 ## Static Side Builder (SSG) - MkDocs
 
 Markdown (.md) to HTML.
