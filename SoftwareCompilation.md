@@ -23,7 +23,7 @@ Future AI Society ([https://www.youtube.com/watch?v=eSNRHZ6mypk](https://www.you
 
 A) **Starting** Visual Studio
 
-B1) If not cloned already: Using "Cloning a Repository" (on the starting screen of Visual Studio)
+B1) If not cloned already: Using "**Cloning** a Repository" (on the starting screen of Visual Studio)
 - Repository (online) location: https://github.com/FutureAIGuru/BrainSimIII
 - This will download the repo of Brain Sim 3 onto your mashine. You can choose with 'Path' to where exactly.
 
