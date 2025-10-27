@@ -1,5 +1,11 @@
 Related: [[SoftwareUserInterface-UI]]
 
+## On Linux
+
+
+## On Mac
+
+
 ## On Windows
 
 ### Needed
@@ -26,9 +32,6 @@ C) **Compiling** the Repository "BrainSimulator"
 
 **RESULT**: The program will show in the foreground on your screen when the compilation is complete.
 
-## On Mac
-
-## On Linux
 
 ## Example Content
 
