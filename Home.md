@@ -98,7 +98,7 @@ Welcome to the BrainSimIII wiki!
 - [SoftwareModuleVision](SoftwareModuleVision)
 - [SoftwareNeuronEngine](SoftwareNeuronEngine)
 - [SoftwareProgrammingInterface](SoftwareProgrammingInterface)
-- [SoftwareUniversalKnowledgeStore-UKS](SoftwareUniversalKnowledgeStore-UKS)
+- [SoftwareUniversalKnowledgeStore-UKS](SoftwareUKS)
 - [[SoftwareUKSContentExample]]
 - [SoftwareUserInterface-UI](SoftwareUserInterface-UI)
 - [SoftwareVersion](SoftwareVersion)
