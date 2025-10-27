@@ -3,7 +3,7 @@
 ### Needed
 
 Visual Studio installed (https://visualstudio.microsoft.com/de/downloads/). 
-With the ".NET desktop developer" package option in the installation process activated.
+With the ".NET desktop developer" package option activated in the installation process.
 
 ### Starting Process
 
@@ -31,6 +31,6 @@ A **preview** of some content for the UKS. Importing an example UKS-Set:
 
 A) In the topbar `File -> Open` 
 
-B) going to the Repository of BrainSimulator and navigate to "BrainSimulator/UKSContent/Demo1.xml"
+B) Going to the repository of BrainSimulator and navigate to "BrainSimulator/UKSContent/Demo1.xml"
 
 **RESULT**: The program will show the four basic modules. In the UKS then will be some 'thnigs'.
