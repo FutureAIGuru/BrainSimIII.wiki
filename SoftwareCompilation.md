@@ -8,10 +8,13 @@ Related: [[SoftwareUKSContentExample]], [[SoftwareUserInterface-UI]]
 
 ## On Windows
 
-### Needed
+### /Needed
 
 Visual Studio installed (https://visualstudio.microsoft.com/de/downloads/). 
-With the ".NET desktop developer" package option activated in the installation process.
+
+**Hint**:
+
+- With the ".NET desktop developer" package option activated in the installation process.
 
 ### Starting Process
 
