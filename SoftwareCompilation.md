@@ -1,4 +1,4 @@
-Related: [[SoftwareUserInterface-UI]]
+Related: [[SoftwareUKSContentExample]], [[SoftwareUserInterface-UI]]
 
 ## On Linux
 
@@ -31,14 +31,3 @@ C) **Compiling** the Repository "BrainSimulator"
 - 'Click' on the folder "BrainSimulator" beforehand. This activates the right folder for Visual Studio to compile.
 
 **RESULT**: The program will show in the foreground on your screen when the compilation is complete.
-
-
-## Example Content
-
-A **preview** of some content for the UKS. Importing an example UKS-Set:
-
-A) In the topbar `File -> Open` 
-
-B) Going to the repository of BrainSimulator and navigate to "BrainSimulator/UKSContent/Demo1.xml"
-
-**RESULT**: The program will show the four basic modules. In the UKS-window then will be some 'things'.
