@@ -14,7 +14,7 @@ Related: [[SoftwareUKSContentExample]], [[SoftwareUserInterface-UI]]
 
 **Hint**:
 
-- With the ".NET desktop developer" package option (you can activated that in the installation process).
+- With the ".NET desktop developer" package (you can activated that option in the installation process).
 
 ### Starting Process
 
