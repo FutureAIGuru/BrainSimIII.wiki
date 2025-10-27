@@ -1,6 +1,8 @@
+## Static Side Builder (SSG) - MkDocs
+
 At the moment MkDocs ist startet manually to build the files ([DocumentationFormat](DocumentationFormat.md)).
 
-# Parts
+### Parts
 
 **GitHub Actions**
 
