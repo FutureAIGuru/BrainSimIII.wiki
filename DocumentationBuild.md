@@ -1,6 +1,6 @@
 ## GitHub Wiki
 
-GitHub Wiki transforms md files to html itself, no need to care about that.
+GitHub Wiki transforms textfiles to html itself, no need to care about that.
 
 ## Static Side Builder (SSG) - MkDocs
 
