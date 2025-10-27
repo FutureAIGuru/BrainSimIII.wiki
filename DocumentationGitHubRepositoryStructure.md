@@ -1,3 +1,7 @@
+## GitHub Wiki
+
+## Static Side Builder (SSG) - MkDocs
+
 **./Docs/**
 
 // Output-Direcory of build up documentation from a static site generator (SSG) ('MkDocs' atm).
