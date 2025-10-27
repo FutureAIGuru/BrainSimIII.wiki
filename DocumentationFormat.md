@@ -1,6 +1,7 @@
-Markdown (.md) to HTML.
-	(with MkDocs)
+## Static Side Builder (SSG) - MkDocs
 
-## Colour
+Markdown (.md) to HTML.
+
+### Colour
 
 The "palette" of MkDocs can be used, or a individual `.css` file. The css needs to be in the "docs_dir" of MkDocs.
