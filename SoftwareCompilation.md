@@ -10,7 +10,7 @@ Related: [[SoftwareUKSContentExample]], [[SoftwareUserInterface-UI]]
 
 ### /Needed
 
-Visual Studio installed (https://visualstudio.microsoft.com/de/downloads/). 
+- Visual Studio installed (https://visualstudio.microsoft.com/de/downloads/). 
 
 **Hint**:
 
