@@ -1,6 +1,6 @@
 **Problem**
 
-- WPF/WinForms (BS3 uses the User Interface (UI) capability from WindowsOS)
+- WPF/WinForms (BS3 uses the User Interface (UI) library from WindowsOS)
 
 **Possability atm**
 
