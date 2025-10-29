@@ -2,6 +2,10 @@
 
 - The user interface uses 'WPF'/'WinForms' (desktop-user-interface-library from WindowsOS)
 
+**Needed for OS independence**
+
+- Removal/Adaption of all Windows‑specific calls (Microsoft.Win32, WPF‑APIs, hardcoded DLL‑names / Path-seperator-signs).
+
 **Possability atm**
 
 - WINE (https://www.winehq.org/) for Linux/MacOS 
