@@ -8,4 +8,4 @@
 
 **Proposition**
 
-- Docker Desktop (wouldn't be able to run the WPF on Linux directly)
+- Docker Desktop (as docker is best with a Linux environment, WINE then could put into the docker BS3 image)
