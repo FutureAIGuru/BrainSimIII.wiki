@@ -1,3 +1,1 @@
-- WPF (Windows)
-- WMF (Windows Forms)
-- .NET SKD
+https://github.com/FutureAIGuru/BrainSimIII/network/dependencies
