@@ -13,6 +13,8 @@
 
 **Proposition**
 
+- OS independent UI
+
 - Docker Desktop (as docker is best with a Linux environment, WINE then could put into the docker BS3 image)
   - // A growing UKS would need settings to be done in Docker. Thats a possable complication point.
     - A Docker Volume ist just a folder on the mashine, and only restricted by the partition size. No need to configure a docker volume size.
