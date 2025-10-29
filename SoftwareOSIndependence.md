@@ -1,6 +1,7 @@
 **Problem**
 
-- The user interface uses 'WPF'/'WinForms' (desktop-user-interface-library from WindowsOS)
+- WPF: The user interface (desktop-user-interface-library from WindowsOS)
+- WinForms / Microsoft.Win32 / Windows‑APIs: OpenFileDialog, MessageBox, Microsoft.Win32, u.ä.
 
 **Needed for OS independence**
 
