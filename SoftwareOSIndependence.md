@@ -22,7 +22,7 @@
 - Platform‑abstractions:
   - Cross-platform .NET APIs: like `Stopwatch.GetTimestamp()` instead of `GetSystemTimePreciseAsFileTime`.
   - `Path.Combine` or `Path.PathSeparator` instead of backslashes.
-- Platform-conditionalizing:
+- /Platform-conditionalizing:
   - conditional compilation and RuntimeInformation to gate Windows‑specific code: if (RuntimeInformation.IsOSPlatform(OSPlatform.Windows)) { /* win-only */ }.
 
 ## Possability atm
