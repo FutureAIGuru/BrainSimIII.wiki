@@ -4,7 +4,7 @@
 
 **Possability atm**
 
-- WINE (https://www.winehq.org/) for Linux/MacOS
+- WINE (https://www.winehq.org/) for Linux/MacOS (no documentation about it yet, your help writing the article is welcome)
 
 **Proposition**
 
