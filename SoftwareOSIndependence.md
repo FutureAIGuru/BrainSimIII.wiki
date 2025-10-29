@@ -18,7 +18,7 @@
 **Needed for OS independence**
 
 - UI switch
-  - (**Avalonia**, .NET MAUI, tkinter, ..)
+  - (Avalonia, .NET MAUI, tkinter, ..)
 - Platform‑abstractions:
   - Cross-platform .NET APIs: like `Stopwatch.GetTimestamp()` instead of `GetSystemTimePreciseAsFileTime`.
   - `Path.Combine` or `Path.PathSeparator` instead of backslashes.
