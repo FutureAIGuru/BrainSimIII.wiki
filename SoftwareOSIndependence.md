@@ -4,8 +4,8 @@
 
 **Possability atm**
 
-- WINE for Linux/MacOS
+- WINE (https://www.winehq.org/) for Linux/MacOS
 
 **Proposition**
 
-- Docker Desktop
+- Docker Desktop (wouldn't be able to run the WPF on Linux directly)
