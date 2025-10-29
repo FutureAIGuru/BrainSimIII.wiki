@@ -1,6 +1,6 @@
 **Problem**
 
-- WPF/WinForms
+- WPF/WinForms from WindowsOS
 
 **Possability atm**
 
