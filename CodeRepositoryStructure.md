@@ -2,6 +2,8 @@ Link: [https://github.com/FutureAIGuru/BrainSimIII](https://github.com/FutureAIG
 
 ### `./BrainSimMAC/`
 
+Python-Modules.
+
 ### `./BrainSimulator/`
 
 Main directory. Contains the source code for the simulator, the user interface, and the modules.
