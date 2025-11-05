@@ -24,7 +24,7 @@ Section: What makes the Brain Simulator II Unique?
 * Source: 2025-09-23 How We Think! (And AI Could Too)
 
 
-## Development_Philosophy
+
 > We don’t presently know precisely how to create Artificial General Intelligence. I’ll describe many ideas in this chapter but their implementation is not well defined. Since we don’t have all the answers, the Brain Simulator is an experimental platform. It’s easy to try out new ideas and learn where improvements are needed. The Brain Simulator II allows experimentation with different neuron algorithms, different network designs, and higher-level Module software.
 > 
 > The source code download includes many features which are previews of future abilities, experiments that have been superseded, and ideas that are still under development. The development technique follows the AGILE software development process of creating solutions for the simplest cases first. After these work, algorithms are generalized to handle more cases.
