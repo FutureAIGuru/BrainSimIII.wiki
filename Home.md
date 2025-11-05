@@ -4,19 +4,19 @@ Welcome to the BrainSimIII wiki!
 
 ## All Pages
 
-- **[[Approach]]**
-- **[[Architecture]]**
+- [[Approach]]
+- [[Architecture]]
 - [[Brain_Simulator_II_Development_Philosophy]]
 - [[Brain_Simulator_II_Intelligence_Model]]
-- **[[Code]]**
+- [[Code]]
 - [[CodeCommitSchema]]
 - [[CodeLibararies]]
 - [[CodeProgrammingLanguage]]
 - [[CodeRepositoryStructure]]
-- **[[Community]]**
+- [[Community]]
 - [[CommunityDiscord]]
 - [[CommunityExchange]]
-- **[[Concept]]**
+- [[Concept]]
 - [[ConceptAgents]]
 - [[ConceptAxonDelays]]
 - [[ConceptCellGrandmother]]
@@ -64,14 +64,14 @@ Welcome to the BrainSimIII wiki!
 - [[ConceptSynapseModelHebbian]]
 - [[ConceptSynapticGating]]
 - [[ConceptVision]]
-- **[[Contributing]]**
-- **[[Cooperation]]**
-- **[[Difference]]**
+- [[Contributing]]
+- [[Cooperation]]
+- [[Difference]]
 - [[DifferenceANN]]
 - [[DifferenceLearningMachineVsHuman]]
 - [[DifferenceNeuronVsAI]]
 - [[DifferenceNeuronVSTransistor]]
-- **[[Documentation]]**
+- [[Documentation]]
 - [[DocumentationAccess]]
 - [[DocumentationBuild]]
 - [[DocumentationDeployment]]
@@ -81,11 +81,11 @@ Welcome to the BrainSimIII wiki!
 - [[DocumentationSorage]]
 - [[DocumentationStatus]]
 - [[DocumentationTitles]]
-- **[[History]]**
-- **[[Media]]**
-- **[[People]]**
-- **[[Sallie]]**
-- **[[Software]]**
+- [[History]]
+- [[Media]]
+- [[People]]
+- [[Sallie]]
+- [[Software]]
 - [[SoftwareCompilation]]
 - [[SoftwareCompute]]
 - [[SoftwareConfigurationFiles]]
@@ -106,6 +106,6 @@ Welcome to the BrainSimIII wiki!
 - [[SoftwareUKSSize]]
 - [[SoftwareUserInterface-UI]]
 - [[SoftwareVersion]]
-- **[[Tools]]**
-- **[[Website]]**
+- [[Tools]]
+- [[Website]]
 - [[WebsiteAspiration]]
