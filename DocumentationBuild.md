@@ -2,7 +2,7 @@
 
 GitHub Wiki transforms textfiles to html itself, no need to care about that.
 
-## Static Side Builder (SSG) - MkDocs
+## Static Side Builder (SSG) - MkDocs ('deprecated')
 
 At the moment MkDocs ist startet manually to build the files ([DocumentationFormat](DocumentationFormat.md)).
 
