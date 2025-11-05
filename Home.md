@@ -103,7 +103,7 @@ Welcome to the BrainSimIII wiki!
 - [[SoftwareUKSContentExample]]
 - [[SoftwareUKSSize]]
 - [[SoftwareUKSSpeed]]
-- [[SoftwareUserInterface-UI]]
+- [[SoftwareUI]]
 - [[SoftwareVersion]]
 - [[Tools]]
 - [[Website]]
