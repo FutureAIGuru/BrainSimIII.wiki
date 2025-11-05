@@ -2,7 +2,7 @@
 
 **Wiki-Tab**
 
-## Static Side Builder (SSG) - MkDocs
+## Static Side Builder (SSG) - MkDocs ('deprecated')
 
 **GitHub Pages**
 
