@@ -6,7 +6,6 @@ Welcome to the BrainSimIII wiki!
 
 - [[Approach]]
 - [[Architecture]]
-- [[Brain_Simulator_II_Development_Philosophy]]
 - [[Brain_Simulator_II_Intelligence_Model]]
 - [[Code]]
 - [[CodeCommitSchema]]
