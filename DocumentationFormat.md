@@ -2,7 +2,7 @@
 
 Markdown (.md) atm. Other formats are possable.
 
-## Static Side Builder (SSG) - MkDocs
+## Static Side Builder (SSG) - MkDocs ('deprecated')
 
 Markdown (.md) to HTML.
 
