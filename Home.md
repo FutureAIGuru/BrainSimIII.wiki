@@ -68,6 +68,7 @@ Welcome to the BrainSimIII wiki!
 - [[Cooperation]]
 - [[Difference]]
 - [[DifferenceANN]]
+- [[DifferenceBS2VSBS3]]
 - [[DifferenceLearningMachineVsHuman]]
 - [[DifferenceNeuronVsAI]]
 - [[DifferenceNeuronVSTransistor]]
