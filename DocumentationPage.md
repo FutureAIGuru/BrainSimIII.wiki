@@ -1,1 +1,1 @@
-An InformationPart. In terms of "Good Content" ([[DocumentationContentStructure]]). ('Atomic Notes')
+An InformationPart. In terms of "Good Content" ([[DocumentationContentStructure]]). ('Linked Notes')
