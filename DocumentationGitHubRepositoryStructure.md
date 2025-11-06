@@ -1,6 +1,12 @@
 ## GitHub Wiki
 
+**root**
+
+`.md`-Files
+
 **./img/**
+
+pictures used in the .md files
 
 ## Static Side Builder (SSG) - MkDocs ('deprecated')
 
