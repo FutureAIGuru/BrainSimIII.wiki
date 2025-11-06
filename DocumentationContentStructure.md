@@ -13,7 +13,7 @@ Typical elements:
 - Description
 - Link
   - external
-    - `[LINKNAME](URL)
+    - `[LINKNAME](URL)`
   - internal
     - Format: `[[SEITENNAME]]`
 - List
