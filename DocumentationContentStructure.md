@@ -9,16 +9,16 @@ C) **Content**
 
 ## Content
 
-- **Description**
+**Description**
 
-- **Detaillist**
+**Detaillist**
 
 Ideally: Alphabetically sorted details (takes out mental overhead: strips a wiki-entry of a booklike structure (which is an overhead and doesn't let you find things quickly, where also infos are mixed together and an effort has to be made to extract a single information everytime one reads the text.))
 
-- **List**
+**List**
 
 Sometimes an entry can only contain a list.
 
-- **Sequence**
+**Sequence**
 
 A) .. B) .. C) ..
