@@ -51,6 +51,6 @@
 > * ModuleTurn: Distributes Sallie’s rotation to modules that need the information.
 > * ModuleUKS: (Has Dialog) The abstract Universal Knowledge Store.
 > * ModuleUKSN: The Universal Knowledge Store with the addition of a neuron interface.
-> 
+
 > * Source: Brain Simulator II: The Guide - Charles Simon
 > * Chapter: Chapter 6: Modules, List of Current Modules (v1.0)
