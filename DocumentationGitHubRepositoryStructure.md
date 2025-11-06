@@ -2,26 +2,26 @@
 
 **. (root)**
 
-// `.md`-Files
+`.md`-Files
 
 **./img/**
 
-// Pictures used in the .md files
+Pictures used in the .md files
 
 ## Static Side Builder (SSG) - MkDocs ('deprecated')
 
 **./Docs/**
 
-// Output-Direcory of build up documentation from a static site generator (SSG) ('MkDocs' atm).
+Output-Direcory of build up documentation from a static site generator (SSG) ('MkDocs' atm).
 
 **./DocsSource/Content**
 
-// Direcory for selfwritten documentation md-files.
+Direcory for selfwritten documentation md-files.
 
 **./DocsSource/Content/Image**
 
-// Direcory for images used for the documentation md-files. Seperated for easier handling of each files of a filetype.
+Direcory for images used for the documentation md-files. Seperated for easier handling of each files of a filetype.
 
 **./DocsSource/Stylsheet**
 
-// Direcory for styling-parameters to build the documentation beyond the default possable styles of the documentation-tool ('MkDocs').
+Direcory for styling-parameters to build the documentation beyond the default possable styles of the documentation-tool ('MkDocs').
