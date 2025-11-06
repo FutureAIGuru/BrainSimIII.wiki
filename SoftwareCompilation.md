@@ -31,6 +31,6 @@ B2) **Opening** the Repository "BrainSimulator" in Visual Studio
 
 C) **Compiling** the Repository "BrainSimulator"
 - The `green-arrow-button` (pointing to the right) in the `top-bar` of Visual Studio.
-- 'Click' on the folder "BrainSimulator" beforehand. This activates the right folder for Visual Studio to compile.
+- 'Clicking' on the folder "BrainSimulator" beforehand. This activates the right folder for Visual Studio to compile.
 
 **RESULT**: The program will show in the foreground on your screen when the compilation is complete.
