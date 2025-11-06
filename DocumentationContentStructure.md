@@ -1,6 +1,6 @@
 A) **Title** ([[DocumentationTitles]])
 
-B) **Related**-Section
+B) /**Related**-Section
 
 If a link is wished but there is no fitting text to put the link to.
 
