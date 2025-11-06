@@ -1,3 +1,5 @@
+Relateed: [[SoftwareNeuronEngine]]
+
 **Function; primary**
 
 - Emitting a spike (dependent on the inputs it receives).
