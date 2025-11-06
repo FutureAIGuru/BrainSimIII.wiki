@@ -14,8 +14,13 @@ Typical elements:
   - external (`[LINKNAME](URL)`)
   - internal (`[[PAGETITLE]]`)
 - List
-  - Ideally sorted alphabetically (takes out mental overhead: strips a wiki-entry of a booklike structure (which is an overhead and doesn't let you find things quickly, where also infos are mixed together and an effort has to be made to extract a single information everytime one reads the text.))
 - Sequence
   - Example: A) .. B) .. C) ..
 - Picture
+- Sections
+  - Header2 (`## `, `### `, ..)
 - Text
+
+Good Structure:
+
+Ideally sorted alphabetically wherever possable and split into simple single informations (takes out mental overhead: strips a wiki-entry of a booklike structure (which is an overhead and doesn't let you find things quickly, where also infos are mixed together and an effort has to be made to extract a single information everytime one reads the text.))
