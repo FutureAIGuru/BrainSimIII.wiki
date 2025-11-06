@@ -1,6 +1,4 @@
-Related: [[DocumentationTitles]]
-
-A) **Title**
+A) **Title** ([[DocumentationTitles]])
 
 B) **Related**-Section
 
