@@ -1,1 +1,1 @@
-An InformationPart. In terms of "Good Content" ([[DocumentationContentStructure]]). ('Atomic Notes', "Pearlchain")
+An InformationPart. In terms of "Good Content" ([[DocumentationContentStructure]]). ('Atomic Notes')
