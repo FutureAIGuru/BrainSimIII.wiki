@@ -16,7 +16,7 @@ Output-Direcory of build up documentation from a static site generator (SSG) ('M
 
 **./DocsSource/Content**
 
-Direcory for selfwritten documentation `-md`-files.
+Direcory for selfwritten documentation `.md`-files.
 
 **./DocsSource/Content/Image**
 
