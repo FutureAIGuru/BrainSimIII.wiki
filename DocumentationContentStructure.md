@@ -1,3 +1,5 @@
+Related: [[DocumentationPage]]
+
 A) **Title** ([[DocumentationTitles]])
 
 B) /**Related**-Section
