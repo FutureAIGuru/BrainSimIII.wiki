@@ -20,6 +20,7 @@ Welcome to the BrainSimIII wiki!
 - [[ConceptCellGrandmother]]
 - [[ConceptColumnAllocation]]
 - [[ConceptCommonSense]]
+- [[ConceptComparison]]
 - [[ConceptComprehension]]
 - [[ConceptCorticalColumnsAsGraphNodes]]
 - [[ConceptCycle]]
