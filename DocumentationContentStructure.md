@@ -12,9 +12,9 @@ Good Structure:
 
 Minimal mental capacity for finding what one wants to find.
 
+- Small
 - Sorted alphabetically wherever possable 
 - Split into simple single informations
-- Small
 
 Typical Elements:
 
