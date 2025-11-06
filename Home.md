@@ -56,6 +56,7 @@ Welcome to the BrainSimIII wiki!
 - [[ConceptNeuronModelRandom]]
 - [[ConceptRateDetection]]
 - [[ConceptRelationshipInverse]]
+- [[ConceptSequence]]
 - [[ConceptSpeaking]]
 - [[ConceptSTDP]]
 - [[ConceptSynapse]]
