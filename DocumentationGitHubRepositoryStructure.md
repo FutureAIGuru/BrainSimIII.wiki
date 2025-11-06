@@ -20,7 +20,7 @@ Direcory for selfwritten documentation `.md`-files.
 
 **./DocsSource/Content/Image**
 
-Direcory for images used for the documentation md-files. Seperated for easier handling of each files of a filetype.
+Direcory for images used for the documentation `.md`-files. Seperated for easier handling of each files of a filetype.
 
 **./DocsSource/Stylsheet**
 
