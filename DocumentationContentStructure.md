@@ -12,7 +12,7 @@ Good Structure:
 
 Minimal mental capacity for finding what one wants to find.
 
-- Small but linked (atomic)
+- Small but linked (Atomic Notes)
 - Sorted alphabetically wherever possable 
 - Split into simple single informations
 - Text > Symbols (for clarity)
