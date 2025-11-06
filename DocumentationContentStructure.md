@@ -2,9 +2,9 @@ A) **Title** ([[DocumentationTitles]])
 
 B) **Related**-Section
 
-Helps to keep notes simple, small, but still have the whole picture. (Atomic Notes).
-
 If a link is wished but there is no fitting text to put the link to.
+
+Helps to keep notes simple, small, but still have the whole picture. (Atomic Notes).
 
 C) **Content**
 
