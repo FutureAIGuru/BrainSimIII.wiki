@@ -1,5 +1,3 @@
-API documentaion. Respectively here or "SoftwareModule" in/on its own website-tab?
-
 > “Modules” form a key component of The Brain Simulator II, as explained in Chapter 6. It doesn’t take much experimentation to learn that many functions which we presume to be simple are, in fact, difficult to implement in biological neurons. Enter the Module, which allows programmers to create custom computer code for any cluster of neurons.
 > 
 > This allows for three valuable uses: 1) Modules can implement the “rules” which govern the creation of connections for vast arrays of neurons; 2) Modules can be vastly more efficient than neurons for certain processes; and 3) Modules can be used to implement functionality for which neural implementations are yet to be determined. As an example: we don’t know how binocular depth perception works in the brain, but within a module, we can use trigonometry to perform similar functionality. The chapter includes a list of the Modules which are included with the system at the time of writing.
