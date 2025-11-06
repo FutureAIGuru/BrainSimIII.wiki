@@ -1,5 +1,7 @@
 ## GitHub Wiki
 
+**./img/**
+
 ## Static Side Builder (SSG) - MkDocs ('deprecated')
 
 **./Docs/**
