@@ -24,4 +24,4 @@ Direcory for images used for the documentation `.md`-files. Seperated for easier
 
 **./DocsSource/Stylsheet**
 
-Direcory for styling-parameters to build the documentation beyond the default possable styles of the documentation-tool ('MkDocs').
+Direcory for styling-parameters to build the documentation beyond the default possable styles of the documentation-tool.
