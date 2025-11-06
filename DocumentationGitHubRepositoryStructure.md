@@ -12,7 +12,7 @@ Pictures used in the `.md`-files
 
 **./Docs/**
 
-Output-Direcory of build up documentation from a static site generator (SSG) ('MkDocs' atm).
+Output-Direcory of build up documentation from a static site generator (SSG).
 
 **./DocsSource/Content**
 
