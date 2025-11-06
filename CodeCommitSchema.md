@@ -10,7 +10,7 @@ By giving the commit-message a prefix.
 - docs: 
 - feature: 
 - fix: 
-- update
+- update:
 - ..
 
 ## Github Tags
