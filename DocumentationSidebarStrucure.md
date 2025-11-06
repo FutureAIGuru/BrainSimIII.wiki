@@ -1,3 +1,7 @@
+Related: [[DocumentationTitles]]
+
+**Structure**
+
 > - Area
 > - AreaThing
 
