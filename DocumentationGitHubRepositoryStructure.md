@@ -6,7 +6,7 @@
 
 **./img/**
 
-pictures used in the .md files
+Pictures used in the .md files
 
 ## Static Side Builder (SSG) - MkDocs ('deprecated')
 
