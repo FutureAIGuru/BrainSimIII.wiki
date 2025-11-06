@@ -1,4 +1,4 @@
-Related: [[DocumentationContentStructure]]
+Related: [[DocumentationContentStructure]], [[DocumentationPage]]
 
 **Structure**
 
