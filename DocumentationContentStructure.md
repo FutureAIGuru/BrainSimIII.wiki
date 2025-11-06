@@ -10,7 +10,7 @@ C) **Content**
 
 Good Structure:
 
-Frees mental capacity (strips a wiki-entry of a booklike structure (which is an overhead and doesn't let you find things quickly, where also infos are mixed together and an effort has to be made to extract a single information everytime one reads the text.))
+Frees mental capacity
 
 - Sorted alphabetically wherever possable 
 - Split into simple single informations
