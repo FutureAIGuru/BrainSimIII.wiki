@@ -1,4 +1,4 @@
-Relateed: [[SoftwareNeuronEngine]]
+Related: [[SoftwareNeuronEngine]]
 
 **Function; primary**
 
