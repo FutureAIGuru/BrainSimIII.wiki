@@ -1,6 +1,6 @@
 Welcome to the BrainSimIII wiki!
 
-| [API](https://futureaisociety.org/Documentation/html/) | [Books](https://futureaisociety.org/resources/books/) | [FAQ](./FAQ.md) | [Installation Guide](SoftwareInstallation) | [Website](https://futureaisociety.org/) | [Youtube](https://www.youtube.com/@FutureAISociety) |
+| [API](https://futureaisociety.org/Documentation/html/) | [Books](https://futureaisociety.org/resources/books/) | [FAQ](https://github.com/FutureAIGuru/BrainSimIII/blob/main/FAQ.md) | [Installation Guide](SoftwareInstallation) | [Website](https://futureaisociety.org/) | [Youtube](https://www.youtube.com/@FutureAISociety) |
 
 ## All Pages
 
