@@ -15,6 +15,7 @@ Minimal mental capacity for finding what one wants to find.
 - Small but linked (atomic)
 - Sorted alphabetically wherever possable 
 - Split into simple single informations
+- Text > Symbols (for clarity)
 
 Typical Elements:
 
