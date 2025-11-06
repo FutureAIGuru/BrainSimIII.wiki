@@ -10,7 +10,7 @@ C) **Content**
 
 Good Structure:
 
-Frees mental capacity
+Minimal mental capacity for finding what one wants to find.
 
 - Sorted alphabetically wherever possable 
 - Split into simple single informations
