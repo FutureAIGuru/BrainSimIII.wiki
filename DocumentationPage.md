@@ -1,1 +1,1 @@
-An InformationArea.
+An InformationPart. In terms of "Good Content" ([[DocumentationContentStructure]]).
