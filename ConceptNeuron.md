@@ -13,6 +13,3 @@ Related: [[SoftwareNeuronEngine]]
 	The way it “decides” to emit a spike depends on the “[ConceptNeuronModel](ConceptNeuronModel.md).”
 
 *(Source: Brain Simulator II: The Guide - Charles Simon. Chapter 2: Modeling Neurons and Synapses, The Integrate and Fire Model)
-
-
-## Spike
