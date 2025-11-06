@@ -79,6 +79,7 @@ Welcome to the BrainSimIII wiki!
 - [[DocumentationDeployment]]
 - [[DocumentationFileFormat]]
 - [[DocumentationGitHubRepositoryStructure]]
+- [[DocumentationPage]]
 - [[DocumentationSidebarStrucure]]
 - [[DocumentationSorage]]
 - [[DocumentationStatus]]
