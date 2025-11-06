@@ -8,8 +8,6 @@ Helps to keep notes simple, small, but still have the whole picture. (Atomic Not
 
 C) **Content**
 
-## Content
-
 **Description**
 
 **Detaillist**
