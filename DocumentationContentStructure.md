@@ -6,7 +6,7 @@ B) /**Related**-Section
 
 If a link is wished but there is no fitting text to put the link to.
 
-Helps to still have the whole picture. (Atomic Notes).
+Helps to still have the whole picture. (Linked Notes).
 
 C) **Content**
 
