@@ -1,1 +1,1 @@
-A selfcontaining InformationArea.
+A selfcontaining InformationPiece.
