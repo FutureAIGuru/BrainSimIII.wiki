@@ -3,7 +3,7 @@ Helpful for the automated creation of the (visual) history of BrainSim.
 Used for [SoftwareVersion](SoftwareVersion.md).
 
 ## Conventional Commits
-By giving the commit-message a prefix.
+Possable by giving the commit-message a prefix.
 
 **Prefix**
 
