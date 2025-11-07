@@ -1,4 +1,4 @@
-Related: [[ConceptGraphEdge]], [[SoftwareUKSThing]]
+Related: [[SoftwareUKSThing]]
 
 Datastructure (Software-Code) ("BrainSimIII\UKS\Relationship.cs"). Represents an [[ConceptGraphEdge]].
 
