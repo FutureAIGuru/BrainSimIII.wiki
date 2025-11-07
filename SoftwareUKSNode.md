@@ -1,6 +1,6 @@
 One node in the UKS comprises of x [[ConceptNeuron]]s.
 
-# 
+## Biology
 CorticalColumnsAsGraphNodes
 
 > The neocortex appears surprisingly uniform. Unlike a computer chip where different regions look and act very differently, the neocortex consists of millions of repeating structures called cortical columns. These aren't identical, but they're close, which raises a new question. If all these columns are so similar, how do they produce such vastly different capabilities from vision to language to reasoning to love? I believe there's a compelling answer. Each cortical column functions like a node in a graph.
