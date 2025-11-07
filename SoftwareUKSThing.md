@@ -7,3 +7,7 @@ Each relationship produces a list for a "Thing" with all the neurons to/from.
   - child-nodes (`children`)
   - parent-nodes (`parents`)
   - references (Attribute) (`references`)
+
+## "Attribute(s)"
+
+"has fur", "is brown", ..
