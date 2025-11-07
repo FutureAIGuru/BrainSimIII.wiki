@@ -1,6 +1,6 @@
 Related: [[ConceptGraphEdge]], [[SoftwareUKSThing]]
 
-Datastructure (Software-Code). Represents a [[ConceptSynapse]].
+Datastructure (Software-Code). Represents a [[ConceptGraphEdge]].
 
 Contains:
   - Date `lastUsed`
