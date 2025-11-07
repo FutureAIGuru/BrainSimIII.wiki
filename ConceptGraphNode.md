@@ -1,1 +1,1 @@
-Related: [[ConceptCorticalColoumnAsGraphNodes]], [[SoftwareUKSNode]]
+Related: [[ConceptCorticalColoumnAsGraphNodes]], [[ConceptGraphEdge]]

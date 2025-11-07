@@ -28,6 +28,7 @@ Welcome to the BrainSimIII wiki!
 - [[ConceptForgetting]]
 - [[ConceptGraph]]
 - [[ConceptGraphAttributeRecall]]
+- [[ConceptGraphEdge]]
 - [[ConceptGraphEnergyEfficiency]]
 - [[ConceptGraphFeatures]]
 - [[ConceptGraphImplementation]]

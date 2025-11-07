@@ -1,4 +1,4 @@
-Related: [[SoftwareUKSNode]], [[SoftwareUKSThing]]
+Related: [[ConceptGraphEdge]], [[SoftwareUKSThing]]
 
 Datastructure (Software-Code). Represents a [[ConceptSynapse]].
 - Holds a "weight" for calculations for signal-flow in the [[SoftwareUKS]].
