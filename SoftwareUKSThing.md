@@ -1,11 +1,11 @@
 Datastructure (Software-Code) ("BrainSimIII\UKS\Thing.cs"). Represents a [[ConceptGraphNode]]. 
 
 Contains:
-  - List `relType`
+  - List `relType`/ `relationshipsAsType`
     - A list of Relationship objects where this Thing is the type
-  - List `source`
+  - List `source`/`relationships`
     - A list of Relationship objects where this Thing is the source
-  - List `target`
+  - List `target`/ `relationshipsFrom`
     - A list of Relationship objects where this Thing is the target
   - Number `weight`
     - For calculations for signal-flow in the [[SoftwareUKS]].
