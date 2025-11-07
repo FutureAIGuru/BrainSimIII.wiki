@@ -13,7 +13,7 @@ Contains:
   - Variable `source`/ `relationships`
   - Variable `target`/`relationshipsFrom`
 
-Concrete relationships are saved in the UKS XML-file.
+Concrete "relationships" are saved in the UKS XML-file.
 
 A relationship is comprised of a minimum of six \[[]]s.
 
