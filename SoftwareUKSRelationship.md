@@ -3,6 +3,7 @@ Related: [[ConceptGraphEdge]], [[SoftwareUKSThing]]
 Datastructure (Software-Code). Represents a [[ConceptSynapse]].
 
 Contains:
+  - Date `lastUsed`
   - List `clauses` (Relationship to other relationships)
   - Number `hits` (Counter for learningalgorithms)
   - Number `misses` (Counter for learningalgorithms)
