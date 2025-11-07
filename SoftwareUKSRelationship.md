@@ -3,11 +3,17 @@ Related: [[ConceptGraphEdge]], [[SoftwareUKSThing]]
 Datastructure (Software-Code). Represents a [[ConceptSynapse]].
 
 Contains:
+  - List `clauses` (Relationship to other relationships)
+  - Number `hits` (Counter for learningalgorithms)
+  - Number `misses` (Counter for learningalgorithms)
   - Number `weight`
     - for calculations for signal-flow in the [[SoftwareUKS]].
   - Variable `relType`
   - Variable `source`
   - Variable `target`
+
+
+lastUsed (Zeitstempel der letzten Nutzung)
 
 Concrete relationships are saved in the UKS XML-file.
 
@@ -15,4 +21,4 @@ A relationship is comprised of a minimum of six \[[]]s.
 
 ## Note
 
-TBD (the datastructure will be deprecated at some point to make a relationship a Thing-dadastructure too to enable more intricate Relationships ~"Fido -> has (-> since -> 2025) -> Fur")
+TBD (the datastructure will be deprecated at some point to make a relationship a Thing-dadastructure too to enable more intricate Relationships: ~"Fido -> has (-> since -> 2025) -> Fur")
