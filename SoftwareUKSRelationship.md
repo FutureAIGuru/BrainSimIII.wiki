@@ -9,6 +9,8 @@ Contains:
   - Variable `source`
   - Variable `target`
 
+A concrete relationship is saved as a XML-file.
+
 A relationship is comprised of a minimum of six \[[]]s.
 
 ## Note
