@@ -2,8 +2,8 @@ Software-Code: Datastructure. Represents a [[ConceptGraphNode]].
 
 Holds a list for each [[SoftwareUKSRelationship]] for a [[SoftwareUKSNode]].
 
-Each relationship produces a list with all the neurons to/from.
-	- back-references (`referencedBy`)
-	- child-nodes (`children`)
-	- parent-nodes (`parents`)
-	- references (Attribute) (`references`)
+Each relationship produces a list for a "Thing" with all the neurons to/from.
+  - back-references (`referencedBy`)
+  - child-nodes (`children`)
+  - parent-nodes (`parents`)
+  - references (Attribute) (`references`)
