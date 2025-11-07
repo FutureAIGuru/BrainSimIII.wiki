@@ -1,4 +1,4 @@
-Related: [[SoftwareUKSContentExample]], [[SoftwareUI]]
+Related: [[SoftwareUI]], [[SoftwareUKSContentExample]]
 
 ## On Linux
 
