@@ -7,4 +7,4 @@ Contains:
   - Number `weight`
     - For calculations for signal-flow in the [[SoftwareUKS]].
 
-The three lists work in Interplay with the [[SoftwareUKSRelationship]]-Object. A link to the relationship-object is filled in one of the three lists depending on the role in the relationship. The reltionship-object then has three variables with the parts of the relationship filled in. 
+The three lists work in Interplay with the [[SoftwareUKSRelationship]]-Object. A link to the relationship-object is filled in one of the three lists depending on the role in the relationship. The relationship-object then has three variables with the parts of the relationship filled in. 
