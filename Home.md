@@ -23,6 +23,7 @@ Welcome to the BrainSimIII wiki!
 - [[ConceptComparison]]
 - [[ConceptComprehension]]
 - [[ConceptCorticalColoumn]]
+- [[ConceptCorticalColoumnAsGraphNodes]]
 - [[ConceptCycle]]
 - [[ConceptForgetting]]
 - [[ConceptGraph]]
