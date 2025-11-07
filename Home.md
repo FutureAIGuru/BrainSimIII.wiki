@@ -108,6 +108,7 @@ Welcome to the BrainSimIII wiki!
 - [[SoftwareUKSContentExample]]
 - [[SoftwareUKSSize]]
 - [[SoftwareUKSSpeed]]
+- [[SoftwareUKSStatement]]
 - [[SoftwareVersion]]
 - [[Tools]]
 - [[Website]]
