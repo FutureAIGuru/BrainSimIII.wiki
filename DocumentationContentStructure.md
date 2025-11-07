@@ -24,9 +24,9 @@ Typical Elements:
   - external (`[LINKNAME](URL)`)
   - internal (`[[PAGETITLE]]`)
 - List
-- Sequence
-  - Example: A) .. B) .. C) ..
 - Picture
 - Sections
   - Header2 (`## `, `### `, ..)
+- Sequence
+  - Example: A) .. B) .. C) ..
 - Text
