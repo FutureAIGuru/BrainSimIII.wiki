@@ -1,4 +1,4 @@
-Datastructure (Software-Code). Represents a [[ConceptGraphNode]]. 
+Datastructure (Software-Code) ("BrainSimIII\UKS\Thing.cs"). Represents a [[ConceptGraphNode]]. 
 
 Holds a list for each [[SoftwareUKSRelationship]] for a [[SoftwareUKSNode]].
 
