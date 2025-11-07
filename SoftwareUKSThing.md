@@ -9,4 +9,4 @@ Contains:
 
 The three lists work in Interplay with the [[SoftwareUKSRelationship]]-Object. A link to the relationship-object is filled in one of the three lists depending on the role in the relationship. The relationship-object then has three variables with the parts of the relationship filled in. 
 
-A concrete thing is saved as a XML-file.
+Concrete things are saved in the UKS XML-file.
