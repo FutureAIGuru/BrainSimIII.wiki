@@ -109,6 +109,7 @@ Welcome to the BrainSimIII wiki!
 - [[SoftwareUI]]
 - [[SoftwareUKS]]
 - [[SoftwareUKSContentExample]]
+- [[SoftwareUKSInheritance]]
 - [[SoftwareUKSNode]]
 - [[SoftwareUKSRelationship]]
 - [[SoftwareUKSSize]]
