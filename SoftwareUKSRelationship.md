@@ -9,7 +9,7 @@ Contains:
   - Variable `source`
   - Variable `target`
 
-A concrete relationship is saved as a XML-file.
+Concrete relationships are saved in the UKS XML-file.
 
 A relationship is comprised of a minimum of six \[[]]s.
 
