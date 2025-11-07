@@ -1,6 +1,6 @@
 Related: [[ConceptGraphEdge]], [[SoftwareUKSThing]]
 
-Datastructure (Software-Code). Represents an [[ConceptGraphEdge]].
+Datastructure (Software-Code) ("BrainSimIII\UKS\Relationship.cs"). Represents an [[ConceptGraphEdge]].
 
 Contains:
   - Date `lastUsed`
