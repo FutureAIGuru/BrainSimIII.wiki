@@ -13,9 +13,6 @@ Contains:
   - Variable `source`
   - Variable `target`
 
-
-lastUsed (Zeitstempel der letzten Nutzung)
-
 Concrete relationships are saved in the UKS XML-file.
 
 A relationship is comprised of a minimum of six \[[]]s.
