@@ -2,8 +2,11 @@ Datastructure (Software-Code) ("BrainSimIII\UKS\Thing.cs"). Represents a [[Conce
 
 Contains:
   - List `relType`
+    - A list of Relationship objects where this Thing is the type
   - List `source`
+    - A list of Relationship objects where this Thing is the source
   - List `target`
+    - A list of Relationship objects where this Thing is the target
   - Number `weight`
     - For calculations for signal-flow in the [[SoftwareUKS]].
 
