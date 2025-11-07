@@ -1,4 +1,4 @@
-Software-Code: Datastructure. Represents a [[ConceptGraphNode]]. 
+Datastructure (Software-Code). Represents a [[ConceptGraphNode]]. 
 
 Holds a list for each [[SoftwareUKSRelationship]] for a [[SoftwareUKSNode]].
 
