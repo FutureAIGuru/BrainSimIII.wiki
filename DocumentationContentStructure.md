@@ -26,7 +26,7 @@ Typical Elements:
 - List
 - Picture
 - Sections
-  - Header2 (`## `, `### `, ..)
+  - Header2 (`## `), Header3 (`### `), ..
 - Sequence
   - Example: A) .. B) .. C) ..
 - Text
