@@ -102,7 +102,7 @@ Welcome to the BrainSimIII wiki!
 - [[SoftwareModule]]
 - [[SoftwareModuleHearing]]
 - [[SoftwareModuleSpeaking]]
-- [[SoftwareModuleUses]]
+- [[SoftwareModuleUsage]]
 - [[SoftwareModuleVision]]
 - [[SoftwareNeuronEngine]]
 - [[SoftwareOSIndependence]]
