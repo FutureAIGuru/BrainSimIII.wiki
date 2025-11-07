@@ -1,13 +1,10 @@
 Datastructure (Software-Code) ("BrainSimIII\UKS\Thing.cs"). Represents a [[ConceptGraphNode]]. 
 
-Holds a list for each [[SoftwareUKSRelationship]] for a [[SoftwareUKSNode]].
+Contains:
+  - List `relType`
+  - List `source`
+  - List `target`
+  - Number `weight`
+    - For calculations for signal-flow in the [[SoftwareUKS]].
 
-Each relationship produces a list for a "Thing" with all the neurons to/from.
-  - back-references (`referencedBy`)
-  - child-nodes (`children`)
-  - parent-nodes (`parents`)
-  - references (Attribute) (`references`)
-
-## "Attribute(s)"
-
-"has fur", "is brown", ..
+The three lists work in Interplay with the [[SoftwareUKSRelationship]]-Object. A link to the relationship-object is filled in one of the three lists depending on the role in the relationship. The reltionship-object then has three variables with the parts of the relationship filled in. 
