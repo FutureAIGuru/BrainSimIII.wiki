@@ -9,9 +9,9 @@ Contains:
   - Number `misses` (Counter for learningalgorithms)
   - Number `weight`
     - for calculations for signal-flow in the [[SoftwareUKS]].
-  - Variable `relType`
-  - Variable `source`
-  - Variable `target`
+  - Variable `relType`/`relationshipsAsType`
+  - Variable `source`/ `relationships`
+  - Variable `target`/`relationshipsFrom`
 
 Concrete relationships are saved in the UKS XML-file.
 
