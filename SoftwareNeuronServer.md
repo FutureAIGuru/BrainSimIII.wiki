@@ -1,0 +1,1 @@
+If the [[SoftwareNeuronEngine]] is implemented on a different computer then the one the users BS interface is on, then BS uses an implementation called the “Neuron Server”—it’s the same Neuron Engine, but with the added ability to handle connections and interfaces that cross machine boundaries on a network.

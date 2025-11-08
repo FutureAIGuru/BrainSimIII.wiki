@@ -15,8 +15,8 @@ Contains:
 
 Concrete "relationships" are saved in the UKS XML-file.
 
-A relationship is comprised of a minimum of six \[[]]s.
+A relationship is comprised of a minimum of six \[[ConceptNeuron]]s.
 
 ## Note
 
-TBD (the datastructure will be deprecated at some point to make a relationship a Thing-dadastructure too to enable more intricate Relationships: ~"Fido -> has (-> since -> 2025) -> Fur")
+TBD (the datastructure will be deprecated at some point to make a relationship a Thing-datastructure too to enable more intricate Relationships: ~"Fido -> has (-> since -> 2025) -> Fur")

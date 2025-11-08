@@ -105,6 +105,7 @@ Welcome to the BrainSimIII wiki!
 - [[SoftwareModuleUsage]]
 - [[SoftwareModuleVision]]
 - [[SoftwareNeuronEngine]]
+- [[SoftwareNeuronServer]]
 - [[SoftwareOSIndependence]]
 - [[SoftwareProgrammingInterface]]
 - [[SoftwareUI]]
