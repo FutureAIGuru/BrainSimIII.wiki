@@ -2,7 +2,9 @@ Related: [[ConceptNetwork]]
 
 **Intention**
 
-It doesn’t take much experimentation to learn that many functions which we presume to be simple are, in fact, difficult to implement in biological neurons. Enter the Module, which allows programmers to create custom computer code for any cluster of neurons.
+Software shortcuts.
+
+It doesn’t take much experimentation to learn that many functions which we presume to be simple are, in fact, difficult to implement in biological neurons. A Module allows programmers to create custom computer code for any cluster of neurons ([[ConceptNetwork]]).
 
 # 
 

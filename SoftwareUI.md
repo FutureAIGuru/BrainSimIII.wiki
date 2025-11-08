@@ -1,5 +1,7 @@
 Related: [[SoftwareProgrammingInterface]]
 
+Can displays the neuron array (or some portion of it) so you can see what’s going on and view or edit the pattern of connections.
+
 > Unique to The Brain Simulator II is the user interface as described in Chapter 7. 
 > You can examine and modify a neuron network while it is operating to design useful functionality. You can add or modify synapses and neuron parameters on-the-fly. And once created, neural circuits can be repeated, moved, saved, edited…anything you need.
 >
