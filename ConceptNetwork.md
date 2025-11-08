@@ -1,14 +1,10 @@
-Combination of neurons and synapses that might perform some interesting/useful function. 
+Combination of [[ConceptNeuron]]s and [[ConceptSynapse]]s that might perform some interesting/useful function. 
 
-Every neuron and synapse has a specific state in the network depending on its model (which defines what will happen next).
+Every neuron and synapse has a specific state in the network depending on its [[ConceptNeuronModel]] (which defines what will happen next).
 
 Information from one network can be included in other networks.
 
-**File**
-
-Can be saved to files and restored for future computation. 
-
-XML file (At present) (a standard document file format). Can be examined with any basic text editor. 
+A network-state can be saved to files and restored for future computation. ([[ConceptNetworkFile]])
 
 ## List of Current Networks (v1.0)
 
