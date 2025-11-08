@@ -4,7 +4,9 @@ Two ways:
 
 1 ) Simple way
 
-> Connecting each the different neurons with synapses of weight 0.5 and -.5. The neuron with the faster-spiking signal will accumulate a threshold-charge faster and cause it to spike while suppressing the other.
+Connecting each of the different neurons via synapses of weight +0.5 and -0.5. The neuron with the faster-spiking signal will accumulate a 'charge' faster and cause it to spike (while suppressing the other).
+
+Example:
 
 Neuron(A(Rate:1/s)) --(+0,5)-> Neuron(A_Faster(Threshold: 1))
 
