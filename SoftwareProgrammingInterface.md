@@ -1,3 +1,5 @@
+Related: [[SoftwareUI]]
+
 With the Programming-Interface you can write your own [[ConceptNeuronModel]]s or [[SoftwareModule]]s where the details are left to the source code. 
 
 > The Neuron Engine interface
