@@ -2,7 +2,7 @@
 >
 > * Source: Brain Simulator II _ The Guide - Charles Simon
 > * Chapter: The Structure of this Book
->
+
 > One thing which sets the Brain Simulator II apart from other neural simulators is its user interface, which includes a display of the content of the simulator. Rather than a black box that simply displays an answer, the neuron content and module dialogs can show exactly what is going on as the network evolves. The main thrust of the Brain Simulator is to create AGI and, along the way, various pieces need to fit together and coordinate to create a whole. Being able to see the pieces is a key feature.
 >
 > * Source: Brain Simulator II _ The Guide - Charles Simon

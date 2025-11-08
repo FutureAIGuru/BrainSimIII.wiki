@@ -1,16 +1,17 @@
 - The AGI Strategy
-  - An experimental capability. Easy to revise experiments.
+  - Experimental capability. 
     - Allows experimentation with different neuron algorithms, different network designs, and higher-level Module software.
+    - Easy to revise experiments.
   - No limit to the features which can be easily added.
-- The User Interface
+- The [[SoftwareUI]]
   - Graphical display of neurons and Modules lets users explore and modify the internal workings of the network in real time.
-- Spiking Neuron Engine
+- The Spiking [[SoftwareNeuronEngine]]
   - Brain Simulator can process up to 2.5 billion synapses per second on a desktop computer. 
   - Networks can be distributed across a LAN with estimates of neocortex equivalence with 160 servers.
-- Software Modules and Applicatons
+- The [[SoftwareModule]]s and Applicatons
   - “Modules” to create any desired functionality for rapid experimentation.
     - Already 50+ Modules perform a variety of AI tasks.
-- An artificial entity "Sallie"
+- An artificial entity "[[Sallie]]"
   - Lives in a simulated world and can integrate input from multiple senses.
   - Can recognize objects with binocular vision and associate them with words she hears.
   - Can plan a sequence of actions.
