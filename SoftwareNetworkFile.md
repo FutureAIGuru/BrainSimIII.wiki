@@ -2,7 +2,7 @@ Complete content and state of the [[ConceptNetwork]].
 
 **Format**
 
-XML file (At present) (a standard document file format). Can be examined with any basic text editor. 
+XML file (at present) (a standard document file format). Can be examined with any basic text editor. 
 
 **Includes**
 
