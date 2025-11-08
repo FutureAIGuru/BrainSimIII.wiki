@@ -1,0 +1,15 @@
+- The AGI Strategy
+  - An experimental platform which is easy to revise.
+- The User Interface
+  - Graphical display of neurons and Modules lets users explore and modify the internal workings of the network in real time.
+- Spiking Neuron Engine
+  - Brain Simulator can process up to 2.5 billion synapses per second on a desktop computer. 
+  - Networks can be distributed across a LAN with estimates of neocortex equivalence with 160 servers.
+- Software Modules and Applicatons
+  - “Modules” to create any desired functionality for rapid experimentation.
+    - Already 50+ Modules perform a variety of AI tasks.
+- An artificial entity "Sallie"
+  - Lives in a simulated world and can integrate input from multiple senses.
+  - Can recognize objects with binocular vision and associate them with words she hears.
+  - Can plan a sequence of actions.
+  - Can manipulate objects to achieve a goal.
