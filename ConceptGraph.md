@@ -4,4 +4,6 @@ The Brain as a Graph
 
 > Every observation about human behavior, every constraint of biology, and every comparison with AI leads us to the same conclusion. The brain must be a graph, and not just any graph, but a richly structured dynamic graph of neuron clusters. It's the only possible model of knowledge in the human brain.
 
-* Source: 2025-08-26 From Dogs to Consciousness: Why Everything is in a Graph
+> * Source: 2025-08-26 From Dogs to Consciousness: Why Everything is in a Graph
+
+"the graph becomes a rectangular array of neurons. Each row in the graph represents a single node. Across the top of the array is a row of control neurons. Firing one of these enables the relationship represented by the column below it. The graph is initialized with a lot of what I call static framework neurons. These are necessary to the operation of the graph, but are independent of the information within the graph. Interestingly, these synapses are nearly all either vertical or horizontal in the graph array." (2019-03-14 Brain Simulator II: Representing Knowledge in Neurons)

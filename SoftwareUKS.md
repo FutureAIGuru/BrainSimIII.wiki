@@ -1,6 +1,8 @@
 Universal Knowledge Store (UKS)
 
-A set of [[SoftwareModule]]s which can create relationships between disparate types of information. 
+A set of [[SoftwareModule]]s ([[ConceptAgent]]) which can create relationships between disparate types of information. 
+
+Implements the functionality of a [[ConceptGraph]], without building every [[ConceptGraphEdge]] or [[ConceptGraphNode]] from a [[SoftwareNeuron]]. The UKS is an abstraction layer.
 
 > Chapter 11 explains how classic graph structures can be implemented in neurons (the genesis of the Modules). 
 > 

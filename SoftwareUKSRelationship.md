@@ -1,6 +1,6 @@
 Related: [[SoftwareUKSThing]]
 
-Datastructure (Software-Code) ("BrainSimIII\UKS\Relationship.cs"). Represents an [[ConceptGraphEdge]].
+Class / Datastructure (Software-Code) ("BrainSimIII\UKS\Relationship.cs"). Represents an [[ConceptGraphEdge]].
 
 Contains:
   - Date `lastUsed`
@@ -15,7 +15,10 @@ Contains:
 
 Concrete "relationships" are saved in the UKS XML-file.
 
-A relationship is comprised of a minimum of six \[[ConceptNeuron]]s.
+"A relationship is comprised of a minimum of six \[[ConceptNeuron]]s."
+(2019-03-14 Brain Simulator II: Representing Knowledge in Neurons)
+
+// To represent a parent-child relationship requires multiple synapses, one from the parent going to the child and one from the child going to the parent.
 
 ## Note
 

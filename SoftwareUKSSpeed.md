@@ -1,0 +1,1 @@
+"One beauty of this system is that if it is constructed from parallel real neurons, the search time is constant regardless of the number of items in the graph or the graph complexity. It varies only with the number of search terms."
