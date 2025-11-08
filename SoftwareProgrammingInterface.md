@@ -7,4 +7,4 @@ With the Programming-Interface you can write your own [[ConceptNeuronModel]]s or
 > The Module Interface
 > 
 > * Source: Brain Simulator II _ The Guide - Charles Simon
-> * Chapter: Chapter 8: The Programming Interface
+> * Chapter 8: The Programming Interface
