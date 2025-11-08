@@ -1,5 +1,7 @@
 - The AGI Strategy
-  - An experimental platform which is easy to revise.
+  - An experimental capability. Easy to revise experiments.
+    - Allows experimentation with different neuron algorithms, different network designs, and higher-level Module software.
+  - No limit to the features which can be easily added.
 - The User Interface
   - Graphical display of neurons and Modules lets users explore and modify the internal workings of the network in real time.
 - Spiking Neuron Engine
