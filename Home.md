@@ -42,7 +42,7 @@ Welcome to the BrainSimIII wiki!
 - [[ConceptMemoryMechanisms]]
 - [[ConceptMentalModel]]
 - [[ConceptNetwork]]
-- [[ConceptNetworkFile]]
+- [[SoftwareNetworkFile]]
 - [[ConceptNeuralSignalRepresentation]]
 - [[ConceptNeuron]]
 - [[ConceptNeuronCluster]]

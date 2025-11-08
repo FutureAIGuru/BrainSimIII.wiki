@@ -4,7 +4,7 @@ Every neuron and synapse has a specific state in the network depending on its [[
 
 Information from one network can be included in other networks.
 
-A network-state can be saved to files and restored for future computation. ([[ConceptNetworkFile]])
+A network-state can be saved to files and restored for future computation. ([[SoftwareNetworkFile]])
 
 ## List of Current Networks (v1.0)
 

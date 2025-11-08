@@ -1,3 +1,5 @@
+Related: [[ConceptNetwork]]
+
 Complete content and state of the network. 
 
 **Format**
