@@ -1,4 +1,4 @@
-Related: [[SoftwareModule]]
+Related: [[ConceptCircuit]], [[SoftwareModule]]
 
 Combination of [[ConceptNeuron]]s and [[ConceptSynapse]]s that might perform some interesting/useful function. 
 

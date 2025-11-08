@@ -20,6 +20,7 @@ Welcome to the BrainSimIII wiki!
 - [[ConceptAGIDoability]]
 - [[ConceptAxonDelays]]
 - [[ConceptCellGrandmother]]
+- [[ConceptCircuit]]
 - [[ConceptColumnAllocation]]
 - [[ConceptCommonSense]]
 - [[ConceptComparison]]
