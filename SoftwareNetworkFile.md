@@ -1,6 +1,4 @@
-Related: [[ConceptNetwork]]
-
-Complete content and state of the network. 
+Complete content and state of the [[ConceptNetwork]]. 
 
 **Format**
 XML file (At present) (a standard document file format). Can be examined with any basic text editor. 
