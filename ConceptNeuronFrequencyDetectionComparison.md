@@ -4,13 +4,15 @@ Related: [[ConceptNeuronFrequencyDetection]]
 > 
 > [picture]
 
-Neuron(A) --(+0,5)-> Neuron(A_Faster(Threshold: 1))
+Neuron(A(Rate:1/s)) --(+0,5)-> Neuron(A_Faster(Threshold: 1))
 
-Neuron(B) --(-0,5)-> Neuron(A_Faster(Threshold: 1))
+Neuron(B(Rate:2/s)) --(-0,5)-> Neuron(A_Faster(Threshold: 1))
 
-Neuron(A) --(-0,5)-> Neuron(B_Faster(Threshold: 1))
+Neuron(A(Rate:1/s)) --(-0,5)-> Neuron(B_Faster(Threshold: 1))
 
-Neuron(B) --(+0,5)-> Neuron(B_Faster(Threshold: 1))
+Neuron(B(Rate:2/s)) --(+0,5)-> Neuron(B_Faster(Threshold: 1))
+
+RESULT: Neuron(B_Faster)-Signal after 1.5s
 
 > * Source: Brain Simulator II _ The Guide - Charles Simon
 > * Chapter: Chapter 4: Applications of Neurons, Frequency/Rate Detection
