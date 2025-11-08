@@ -15,7 +15,7 @@ Welcome to the BrainSimIII wiki!
 - [[CommunityDiscord]]
 - [[CommunityExchange]]
 - [[Concept]]
-- [[ConceptAgents]]
+- [[ConceptAgent]]
 - [[ConceptAGI]]
 - [[ConceptAxonDelays]]
 - [[ConceptCellGrandmother]]
