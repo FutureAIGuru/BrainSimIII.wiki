@@ -1,3 +1,10 @@
+Related: [[ConceptNeuronFrequency]]
+
+> Rate-based signals at the inputs and outputs of the brain have led many to presume that all the internal processing of the brain is likewise rate-based. But when you consider the types of things your brain needs to do, though, you can convince yourself that interior signals of the brain represent meaning in individual neural spikes or clusters of redundant spikes.
+> 
+> * Source: Brain Simulator II _ The Guide - Charles Simon
+> * Chapter: Chapter 4: Applications of Neurons, Frequency/Rate Detection
+
 It’s worth considering a special case where neuron values and synapse weights are restricted to represent digital circuits, to either 1 or 0 (**fixed-weight synapses**).
 
 With a synapse weight of 1, any individual neuron will cause its synapse target neurons to spike and, conversely, a neuron will fire if any incoming spike is received.
