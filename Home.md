@@ -60,6 +60,7 @@ Welcome to the BrainSimIII wiki!
 - [[ConceptNeuronModelLeakyIntegrateAndFire]]
 - [[ConceptNeuronModelRandom]]
 - [[ConceptRateDetection]]
+- [[ConceptRateDetectionComparison]]
 - [[ConceptRelationshipInverse]]
 - [[ConceptSequence]]
 - [[ConceptSpeaking]]

@@ -1,6 +1,6 @@
-Related: [[SoftwareNeuronServer]]
+Related: [[ConceptRateDetection]], [[SoftwareNeuronServer]]
 
-Software that simulates a large array of [[ConceptNeuron]]s and [[ConceptSynapse]]s and calculates their states (e.g., charge, firing).
+Software that simulates a large array of [[ConceptNeuron]]s and [[ConceptSynapse]]s and calculates their states (e.g., charge, firing). (Ensures that when a neuron fires, all of its outgoing synapses are activated and the corresponding target neurons are affected.)
 
 **CalculationFrequency**
 
