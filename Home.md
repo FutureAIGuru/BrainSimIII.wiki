@@ -17,6 +17,7 @@ Welcome to the BrainSimIII wiki!
 - [[Concept]]
 - [[ConceptAgent]]
 - [[ConceptAGI]]
+- [[ConceptAGIDoability]]
 - [[ConceptAxonDelays]]
 - [[ConceptCellGrandmother]]
 - [[ConceptColumnAllocation]]
