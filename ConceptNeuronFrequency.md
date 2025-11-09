@@ -1,5 +1,7 @@
 Related: [[ConceptNeuronLogicality]]
 
+"the time from the onset of the spike to the end of the refractory period is about 4 ms. This means that the maximum firing rate of a neuron is about once every 4 ms or 250 Hz" - Brain Simulator II: The Guide - Charles Simon, * Chapter: Chapter 2
+
 **Input**
 
 Sensory signals which **arrive** at the brain contain information in the form of the **spiking frequency** (/"spiking rate"). Whether it is color, sound intensity, touch, etc., the stronger the sense, the faster the relevant neuron will be spiking.
