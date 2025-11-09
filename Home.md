@@ -61,6 +61,7 @@ Welcome to the BrainSimIII wiki!
 - [[ConceptSpeaking]]
 - [[ConceptSTDP]]
 - [[ConceptSynapse]]
+- [[ConceptSynapseCreation]]
 - [[ConceptSynapseModel]]
 - [[ConceptSynapticGating]]
 - [[ConceptVision]]
