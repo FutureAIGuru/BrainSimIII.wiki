@@ -3,7 +3,7 @@ Related: [[SoftwareSynapse]]
 One-way signaling devices.
 
 - Excitatory synapse
-  - Increasing the voltage of a neuron.
+  - Increasing the voltage of a neuron. (positive number)
 
 - Inhibitory synapse
-  - Decreasing the voltage of a neuron.
+  - Decreasing the voltage of a neuron. (negative number)

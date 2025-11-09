@@ -1,7 +1,7 @@
 Related: [[ConceptNetwork]]
 
-logical gate ([[ConceptNeuronLogicality]])
+Logical gate ([[ConceptNeuronLogicality]])
 
-simple sequencer
+Simple sequencer
 
-storage bit
+Storage bit

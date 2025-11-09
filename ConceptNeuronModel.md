@@ -1,15 +1,25 @@
 The Brain Simulator supports any number of models and new ones can be added easily.
 
-## List
+# List
 * Source: Brain Simulator II _ The Guide - Charles Simon, * Chapter: Chapter 2
 
 ### Always Firing Neuron Model
 
-> For convenience, this neuron model fires at a consistent rate every n Neuron Engine cycles. The “Always” neuron model can be useful for some digital circuit prototypes where continuous firing is needed. In practice, it is the same as the Random model with a standard deviation of zero.
+> For convenience. This neuron model fires at a consistent rate every 'n' Neuron Engine cycles. 
+> 
+> The “Always”-neuron-model can be useful for some digital circuit prototypes where continuous firing is needed. 
+> In practice, it is the same as the Random model with a standard deviation of zero.
 
 ### Burst Neuron Model
 
-> Some biological neurons appear to fire bursts rather than individual spikes. Within the Brain Simulator, the “Burst” model performs a similar function. There are two parameters, one of which governs the number of spikes in the burst and the other the rate of spikes (in cycles). In other respects, the Burst neuron model acts as an IF neuron.
+Some biological neurons appear to fire bursts rather than individual spikes. Within the Brain Simulator, the “Burst” model performs a similar function. 
+
+There are two parameters:
+- the number of spikes in one burst 
+- the rate of spikes (in cycles).
+  - 1 = the burst fires at the maximum neuron firing rate
+
+In other respects, the Burst neuron model acts as an IF-neuron.
 
 ### Color Neuron Model
 
@@ -21,16 +31,41 @@ The Brain Simulator supports any number of models and new ones can be added easi
 
 ### Integrate and Fire Neuron Model
 
-""
+(IF)
+
+"A neuron is evaluated to determine if the internal value exceeds a threshold. If it does, then the synapses list is processed and the weight of each synapse is added to the internal value of the corresponding target neuron."
 
 ### Leaky Integrate and Fire Neuron Model
 
-> The idealized neuron of the [ConceptNeuronModelIntegrateAndFire](ConceptNeuronModelIntegrateAndFire.md) will store its internal charge value indefinitely. In the real world, charge leaks away at some rate, and in neurons, leakage can be significant. This leads to an extension to the model, Leaky Integrated and Fire (LIF).
+(LIF)
 
-> With the LIF model, incoming spikes still contribute to the internal charge of a neuron but between incoming spikes, the charge “leaks” or decays away a little. If the incoming spikes stop, the internal charge will gradually return to 0.0.
+**Leakage** ([[ConceptNeuronLeakage]])
 
-> In the model, the leakage rate defines the fraction of charge which is subtracted in each [SoftwareNeuronEngineCycle](SoftwareNeuronEngineCycle.md). In the Brain Simulator, you can set the leakage rate for individual neurons. If you set the leakage rate to 0, then the LIF neuron acts as an IF neuron because there will be no leakage. If you set the leakage rate to 1, then no charge is maintained from one cycle to the next.
+Between incoming spikes from synapses, the 'charge' (weight) of the neuron “leaks” or decays away a little. 
+
+If the incoming spikes stop, the internal charge will gradually return to 0.0.
+
+**Leakage Rate**
+
+The fraction of charge which is 'subtracted' in each [SoftwareNeuronEngineCycle](SoftwareNeuronEngineCycle.md). 
+
+You can set the leakage rate for individual neurons. 
+
+Can be used as a “high-pass” filter in that if the incoming spike frequency is high enough, the neuron will spike; but if it is lowered, the neuron will never spike.
+
+/If you set the leakage rate to 0, then the LIF-neuron acts as an IF-neuron (as there will be no leakage). /Or if the incoming weight is at least the same as the threshold value of the neuron.
 
 ### Random Neuron Model
 
-> As the random character of neurons is not precisely known, the Brain Simulator has made a first step by incorporating a “Random” neuron model. Neurons with this model act as IF neurons except that in the absence of any stimulation, the neuron will fire at a random interval with a given mean and standard deviation. The overall frequency of random firing is governed by the mean. If the standard deviation is set to 0, the neuron will fire at a constant rate given by the mean. If the standard deviation is negative, the neuron will be disabled. The Random neuron model is used internally to represent always-firing neurons. A random neuron with a long mean will act generally like an IF neuron except that it will occasionally emit a random spike.
+> As the random character of neurons is not precisely known, the Brain Simulator has made a first step by incorporating a “Random” neuron model. 
+> 
+> Neurons with this model act as IF-neurons except that in the absence of any stimulation, the neuron will fire at a random interval with a given mean and standard deviation. 
+> 
+> The overall frequency of random firing is governed by the 'mean'. 
+> If the standard deviation is set to 0, the neuron will fire at a constant rate given by the mean. 
+> If the standard deviation is negative, the neuron will be disabled. 
+> A random neuron with a long mean will act generally like an IF neuron except that it will occasionally emit a random spike.
+> 
+> The Random neuron model is used internally to represent always-firing neurons. 
+
+"Setting the standard deviation to 0 will cause the neuron to fire at a constant rate."
