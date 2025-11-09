@@ -7,6 +7,6 @@ Related: [[SoftwareNeuron]], [[SoftwareNeuronEngine]]
 
 *(Source: Brain Simulator II: The Guide - Charles Simon. Chapter 2: Modeling Neurons and Synapses, The Integrate and Fire Model)
 
-Input
+- Input
 
-Output
+- Output
