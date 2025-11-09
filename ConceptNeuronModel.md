@@ -1,6 +1,6 @@
 The Brain Simulator supports any number of models and new ones can be added easily.
 
-## Models
+## List
 * Source: Brain Simulator II _ The Guide - Charles Simon, * Chapter: Chapter 2
 
 ### Always Firing Neuron Model
