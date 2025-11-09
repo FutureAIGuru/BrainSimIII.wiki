@@ -2,7 +2,7 @@ Universal Knowledge Store (UKS)
 
 Basically a [[ConceptGraph]]. Additionaly posseses a set of [[SoftwareModule]]s ([[ConceptAgent]]) for extra functionality and usability.
 
-Implements the functionality of a [[ConceptGraph]], without building every [[ConceptGraphEdge]] or [[ConceptGraphNode]] from a [[SoftwareNeuron]]. The UKS is an abstraction layer.
+The UKS is an abstraction layer: Implements the functionality of a Graph without building every [[ConceptGraphEdge]] or [[ConceptGraphNode]] from a [[SoftwareNeuron]].
 
 > Chapter 11 explains how classic graph structures can be implemented in neurons (the genesis of the Modules). 
 > 
