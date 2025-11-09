@@ -2,6 +2,8 @@ Related: [[SoftwareSynapse]]
 
 One-way signaling devices.
 
-inhibitory synapse
+- Inhibitory synapse
+  - Increasing the voltage of a neuron.
 
-excitatory synapse
+- Excitatory synapse
+  - Decreasing the voltage of a neuron.
