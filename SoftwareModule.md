@@ -66,3 +66,7 @@ It doesn’t take much experimentation to learn that many functions which we pre
 - ModuleTurn: Distributes Sallie’s rotation to modules that need the information.
 - ModuleUKS: (Has Dialog) The abstract Universal Knowledge Store.
 - ModuleUKSN: The Universal Knowledge Store with the addition of a neuron interface.
+
+- [[SoftwareModuleHearing]]
+- [[SoftwareModuleSpeaking]]
+- [[SoftwareModuleVision]]
