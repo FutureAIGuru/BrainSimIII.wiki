@@ -47,7 +47,7 @@ Welcome to the BrainSimIII wiki!
 - [[ConceptNetwork]]
 - [[ConceptNeuralSignalRepresentation]]
 - [[ConceptNeuron]]
-- [[ConceptCapabilitiesLimitations]]
+- [[ConceptNeuronCapabilitiesLimitations]]
 - [[ConceptNeuronCluster]]
 - [[ConceptNeuronCompleteness]]
 - [[ConceptNeuronFrequency]]
