@@ -8,7 +8,7 @@ One-way signaling devices.
 - Inhibitory synapse
   - Decreasing the voltage of a neuron. (negative number) ([[ConceptSynapseWeight]])
 
-**Amount**
+**SynapseAmount**
 
 From one neuron to another neuron only one synapse in BS.
 
