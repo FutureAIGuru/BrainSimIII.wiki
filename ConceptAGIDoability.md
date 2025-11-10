@@ -1,3 +1,5 @@
+Related: [[Approach]]
+
 5. AGI is not as big a development task as most think. 
   - a. DNA defines initial brain structure but not much DNA data is devoted to neocortex formation. Therefore, the brain (and an AGI) must be possible with repeating patterns of simpler neural circuits or simple rules which govern synapse creation. 
   - b. Brain capacity is bounded by neuron counts. 
