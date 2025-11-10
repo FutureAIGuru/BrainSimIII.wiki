@@ -25,9 +25,19 @@ In other respects, the Burst neuron model acts as an IF-neuron.
 
 ### Color Neuron Model
 
-> The eye receives light and emits spikes down the optic nerve corresponding to (among other things) the color detected at any point in the visual field. The eye has separate sensors to detect different colors (red, green, blue, and gray intensity) and signals from these neurons seem to remain separate through the optic nerve. The computer stores the RGB (or aRGB) triples in single memory words and decodes them as needed—a process that is not biologically plausible. For convenience, there is a “Color” neuron model. It does not spike but simply stores an integer value that could represent a color. As an added convenience, the color of the neuron display in the user interface is governed by the RGB value, so if you have an array of Color neurons, you can see the color image in the user interface. Also, the internal value is displayed or modified in hexadecimal as the “Charge” of any Color neuron.
+(a "Short-Cut Model")
+
+> The eye receives light and emits spikes down the optic nerve corresponding to (among other things) the color detected at any point in the visual field. The eye has separate sensors to detect different colors (red, green, blue, and gray intensity) and signals from these neurons seem to remain separate through the optic nerve.
+> 
+> The computer stores the RGB (or aRGB) triples in single memory words and decodes them as needed—a process that is not biologically plausible. 
+> 
+> For convenience, there is a “Color” neuron model. It does not spike but simply stores an integer value that could represent a color. As an added convenience, the color of the neuron display in the user interface is governed by the RGB value, so if you have an array of Color neurons, you can see the color image in the user interface. Also, the internal value is displayed or modified in hexadecimal as the “Charge” of any Color neuron.
+> 
+> The content of a Color neuron is only useful to Modules because it generates no spikes. To extract a color from the Color neuron, you need a few lines of code which will mask off the portion of the color signal which is of interest. These components of color can then be handled by more biologically plausible neurons. The conversion from a single Color neuron to the spiking rates of four IF neurons (representing red, green blue, and gray intensity) is demonstrated by the code in the ModuleColorComponent Module.
 
 ### FloatValue Neuron Model
+
+(a "Short-Cut Model")
 
 > Like Color, there are times that a high-precision floating-point number is useful. Biological neurons have a limited range of possible, discernible values, because high noise levels (and leakage) limit the number of discrete values a neuron might represent. Also, representing a signal in a neuron’s spiking rate is limited by the speed at which a signal must be represented. Like the Color neuron, neurons with the FloatValue model do not spike and must be accessed via a software module.
 
