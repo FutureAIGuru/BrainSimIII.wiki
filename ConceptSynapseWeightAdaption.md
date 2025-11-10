@@ -1,4 +1,4 @@
-Related: [[ConceptSynapseWeight]]
+Related: [[ConceptSynapseModel#Hebbian Synapse Model]], [[ConceptSynapseWeight]]
 
 **WeightAdaptionAmount**
 

@@ -1,10 +1,10 @@
-Related: [[ConceptLearning]], [[ConceptNeuronModel]], [[ConceptSynapse]], [[ConceptSynapseWeight]]
+Related: [[ConceptLearning]], [[ConceptNeuronModel]], [[ConceptSynapse]]
 
 # List
 
 ### Fixed Synapse Model
 
-'Fixed' weight ("no plasticity") of a synapse. 
+'Fixed' [[ConceptSynapseWeight]] ("no plasticity") of a synapse. 
 
 The default model for synapses (in BS).
 
@@ -14,7 +14,7 @@ Form the basic architecture of a circuit. Their task can be described as to "con
 
 (More generally: "spike-timing-dependent plasticity")
 
-'Variable' weight ("plasticity") of a synapse.
+'Variable' [[ConceptSynapseWeight]] ("plasticity") of a synapse.
 
 They are responsible for storing the actual information—the “content”— and forming/loosening associations (in a circuit).
 
