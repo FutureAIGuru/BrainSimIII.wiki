@@ -57,6 +57,7 @@ Welcome to the BrainSimIII wiki!
 - [[ConceptNeuronLeakage]]
 - [[ConceptNeuronLogicality]]
 - [[ConceptNeuronModel]]
+- [[ConceptNoise]]
 - [[ConceptRecursion]]
 - [[ConceptSequence]]
 - [[ConceptSpeaking]]
