@@ -1,4 +1,6 @@
-Related: [[ConceptSynapseModel]], [[ConceptSynapseWeight]], [[SoftwareSynapse]]
+Related: [[ConceptNeuron]], [[SoftwareSynapse]]
+
+**Function**
 
 One-way signaling devices.
 
@@ -7,3 +9,8 @@ One-way signaling devices.
 
 - Inhibitory synapse
   - Decreasing the voltage of a neuron. (negative number)
+
+**Weight**
+
+[[ConceptSynapseWeight]].
+
