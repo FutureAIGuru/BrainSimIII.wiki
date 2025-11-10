@@ -1,7 +1,9 @@
 Related: [[ConceptNetwork]]
 
-Logical gate ([[ConceptNeuronLogicality]])
+//controle-point
 
-Simple sequencer
+# List
 
-Storage bit
+- Logical gate ([[ConceptNeuronLogicality]])
+- Simple sequencer
+- Storage bit

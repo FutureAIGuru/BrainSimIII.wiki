@@ -6,11 +6,11 @@ Related: [[ConceptNeuronModel]]
 
 # List
 
-### Fixed
+### Fixed Synapse Model
 
 Does not allow for any plasticity and this is the default model for synapses.
 
-### Hebbian
+### Hebbian Synapse Model
 
 If a neuron A targets another neuron B and 'does' fire immediately prior to the firing neuron B, we could assume that neuron A caused the firing of neuron B (or should-have if it didn’t). Therefore, the 'synapse-weight' should be 'increased'.
   - To "remember" this apparently useful/probable causality of neuron A to B connection more.
