@@ -1,4 +1,4 @@
-Related: [[ConceptNeuronLogicality]]
+Related: [[ConceptNeuronLogicality]], [[SoftwareNeuronEngineCycle]]
 
 "the time from the onset of the spike to the end of the refractory period is about 4 ms. This means that the maximum firing rate of a neuron is about once every 4 ms or 250 Hz" - Brain Simulator II: The Guide - Charles Simon, * Chapter: Chapter 2
 
