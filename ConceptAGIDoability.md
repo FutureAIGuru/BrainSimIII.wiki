@@ -9,4 +9,4 @@
   - b. Some subset of human performance could qualify as AGI.
 8. AGI will not be like human intelligence. Human intelligence develops within the context of human goals, emotions, and instincts, which would form a poor basis for AGI.
 
-//Some of the reasoning above is currently subject to dispute and may eventually prove to be in error. The development of the Brain Simulator can help settle philosophical disputes one way or another. At the same time, the structure of the Brain Simulator is lexible enough to adapt to new information as it becomes available.
+> Some of the reasoning above is currently subject to dispute and may eventually prove to be in error. The development of the Brain Simulator can help settle philosophical disputes one way or another. At the same time, the structure of the Brain Simulator is flexible enough to adapt to new information as it becomes available.
