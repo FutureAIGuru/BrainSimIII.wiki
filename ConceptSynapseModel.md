@@ -1,8 +1,4 @@
-Related: [[ConceptLearning]], [[ConceptNeuronModel]]
-
-"Within the "Brain Simulator", only certain synapses are designated as Hebbian. A circuit typically has fixed-weight synapses and only “content” synapses are plastic." 
-
-"For testing purposes, one can select an area of a network and reset all the Hebbian synapses within that area without affecting the fixed-weight synapses. This can be convenient for resetting memory."
+Related: [[ConceptLearning]], [[ConceptNeuronModel]], [[ConceptSynapse]]
 
 # List
 
@@ -12,11 +8,15 @@ Related: [[ConceptLearning]], [[ConceptNeuronModel]]
 
 The default model for synapses (in BS).
 
+Form the basic architecture of a circuit. Their task can be described as to "control" the signal flow in a predefined, stable manner and to define the structure of the network. They could be regarded as the fixed, unchangeable cabling of a system. If the “control” synapses were to change as well like the Hebbian synapses, the entire architecture of the network could become too complex.
+
 ### Hebbian Synapse Model
 
 (More generally: "spike-timing-dependent plasticity")
 
-'Variable' weight of a synapse.
+'Variable' weight ("plasticity") of a synapse.
+
+They are responsible for storing the actual information—the “content”— and forming/loosening associations (in a circuit).
 
 **Mechanism**
 
