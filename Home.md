@@ -39,6 +39,7 @@ Welcome to the BrainSimIII wiki!
 - [[ConceptGraphSearchPerceptual]]
 - [[ConceptHearing]]
 - [[ConceptKnowledgeRepresentationRelational]]
+- [[ConceptLearning]]
 - [[ConceptLearningOneShot]]
 - [[ConceptLearningWithExemplars]]
 - [[ConceptLogicEnergySaving]]
