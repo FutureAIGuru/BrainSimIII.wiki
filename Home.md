@@ -65,6 +65,7 @@ Welcome to the BrainSimIII wiki!
 - [[ConceptSynapseCreation]]
 - [[ConceptSynapseModel]]
 - [[ConceptSynapseWeight]]
+- [[ConceptSynapseWeightAdaption]]
 - [[ConceptSynapticGating]]
 - [[ConceptVision]]
 - [[Contributing]]
