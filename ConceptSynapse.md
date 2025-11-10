@@ -1,4 +1,4 @@
-Related: [[ConceptSynapseModel]], [[SoftwareSynapse]]
+Related: [[ConceptSynapseModel]], [[ConceptSynapseWeight]], [[SoftwareSynapse]]
 
 One-way signaling devices.
 

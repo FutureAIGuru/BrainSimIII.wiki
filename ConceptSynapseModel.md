@@ -1,4 +1,4 @@
-Related: [[ConceptLearning]], [[ConceptNeuronModel]], [[ConceptSynapse]]
+Related: [[ConceptLearning]], [[ConceptNeuronModel]], [[ConceptSynapse]], [[ConceptSynapseWeight]]
 
 # List
 
@@ -35,3 +35,5 @@ They are responsible for storing the actual information—the “content”— a
 - Hebbian1: Weights range from 0 to 1 such that all single synapses are stable (see below).
 - Hebbian2: Weights range from -1 to 1. Weights are varied so pattern recognition is learned with an arbitrary number of input spikes. The synapse weight is limited by the number of incoming synapses to the target neuron.
 - Additional models are anticipated."
+
+"While the ratios of weight increases to decreases are dictated by the desire for stable synapse weights, the absolute amounts of change are dictated by the desire for weights to change as quickly as possible to facilitate rapid learning."
