@@ -14,6 +14,7 @@ A network-state can be saved to files and restored for future computation. ([[So
 - 3DSim—demonstrates the 3D simulator under development.
 - BabyTalk—learns to speak by trial-and-error learning. Where SpeechTest works with words, BabyTalk works with phonemes.
 - BasicNeurons.xml—illustrates the simplest neuron models.
+  - 450-neurons
 - CameraTest—inputs the camera on your computer to neuron values.
 - Imagination—shows how Sallie's internal mental model can be used for imagination.
 - Maze—shows navigation of a maze the way a 3-year-old might. As Sallie explores the maze, she remembers landmarks, the decisions she made, and the results which were achieved. These are the necessary components of reinforcement learning.
