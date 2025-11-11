@@ -1,11 +1,13 @@
 Related: [[ConceptNetwork]]
 
-//content-point
+//content-point, control-point
 
-//controle-point
+// incoming, outgoing
+
+// self-circular
 
 # List
 
 - Logical gate ([[ConceptNeuronLogicality]])
 - Simple sequencer
-- Storage bit
+- Storage bit ([[ConceptMemoryMechanisms]])

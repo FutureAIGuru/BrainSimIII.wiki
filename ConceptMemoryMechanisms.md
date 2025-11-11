@@ -1,9 +1,13 @@
-Four Memory Mechanisms.
+Related: [[ConceptNeuronLogicality]]
 
-> I see four ways that neurons can store information and others may come to light. I have already touched on one method of using neurons to store bits of information by firing continuously, and here I add three more. Because of the size and varied structure within the brain, it is likely that all of these are used.
+> It’s worth considering a special case where neuron values and synapse weights are restricted to represent digital circuits, to either 1 or 0 (**fixed-weight synapses**). With a synapse weight of 1, any individual neuron will cause its synapse target neurons to spike and, conversely, a neuron will fire if any incoming spike is received.
 
-* Source: Brain Simulator II _ The Guide - Charles Simon
-* Chapter: Chapter 4: Applications of Neurons, Four Memory Mechanisms
+Four.
+
+> Because of the size and varied structure within the brain, it is likely that all of these are used.
+> 
+> * Source: Brain Simulator II _ The Guide - Charles Simon
+> * Chapter: Chapter 4: Applications of Neurons, Four Memory Mechanisms
 
 > Memory in Spiking State
 > 
@@ -32,3 +36,15 @@ Four Memory Mechanisms.
 
 * Source: Brain Simulator II _ The Guide - Charles Simon
 * Chapter 4: Applications of Neurons, Memory in Synapses
+
+## Functionalities
+
+**Bit**
+
+Using neurons to store bits of information by firing continuously
+
+Structure: A neuron connected to itself (self-circular). And two synapses connected to it, synapse A with a weight of (+1) and synapse B with a weight of (-1).
+
+Result: It will spike indefinitely if it ever receives a spike from synapse A, and only stop spiking if it receives a spike from synapse B. 
+
+The spiking state of this neuron can represent either a 1 (spiking) or a 0 (non-spiking).
