@@ -2,10 +2,9 @@ Related: [[ConceptCircuit]], [[SoftwareModule]]
 
 Combination of [[ConceptNeuron]]s and [[ConceptSynapse]]s that might perform some interesting/useful function. 
 
-Every neuron and synapse has a specific state in the network depending on its [[ConceptNeuronModel]] (which defines what will happen next).
+Every neuron and synapse has a specific state in the network depending on its [[ConceptNeuronModel]] and [[ConceptSynapseModel]] (which defines what will happen next).
 
-Information from one network can be included in other networks.
-  This means that if you create some useful functionality in a small number of neurons, replicating this functionality many times is a fairly simple prospect.
+Information from one network can be included in other networks. This means that if you create some useful functionality in a small number of neurons, replicating this functionality many times is a fairly simple prospect.
 
 A network-state can be saved to files and restored for future computation. ([[SoftwareNetworkFile]])
 
