@@ -26,14 +26,26 @@ Software shortcuts:
 
 **Methods**
 
+([API](https://futureaisociety.org/Documentation/html/))
+
 Primary:
 - “Initialize”
-  - Is run only once when the module is first added to a network or if requested by the user.
+  - Is run only once when the module is first added to a network or if requested by the user. 
+    - (The Initialize method is called when the module is added to a network, whenever the “Initialize” command is selected from the context menu, or the Neuron Engine is initialized.)
+    - (Note that the Initialize method is not called when the network is loaded from a network XML file as this would change the state of the network which is otherwise unaltered by Saving and Opening.)
   - Within the Initialize method, a module might allocate a slew of synapses.
 - “Fire"
   - Is run once for each cycle of the Neuron Engine.
   - Within the Fire-method, a module might send or receive signals to other functionality within the computer. (For example: A robotic module might sample some neuron values and then send the appropriate signals to various robotic servos to perform some action).
   - The Fire method can sample the state of the neurons in an input image and set values for its own neurons directly.
+
+Secondary:
+- GetNeuron
+- GetNeuronAt
+  - Can return a neuron object for any neuron in the network
+- SetupAfterLoad
+  - If you need to reinitialize something whenever a file is loaded
+- SetupBeforeSave
 
 **Possability**
 
@@ -54,6 +66,10 @@ No limit. ('Rights')
 > The code within the module has full control of the network.
 
 > Modules have direct access to all the underlying resources of the simulator (adding/deleting/  modifying synapses, changing/reading neuron values).
+
+**UsageHint**
+
+> Modules may expose 'public methods' which are accessible to other modules (see 'File'). Generally, modules should communicate by setting 'neuron-values' rather than by 'method-calls' because it makes the modules more generally useful. /However, there are instances where the use of neurons would be tedious and direct method calls are more convenient.
 
 # List of Current Modules (v1.0)
 

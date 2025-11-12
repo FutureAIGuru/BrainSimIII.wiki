@@ -21,7 +21,7 @@
 > * Source: Brain Simulator II: The Guide - Charles Simon
 > * Chapter 5: Networks ([[ConceptNetwork]])
 
-Networks are created per [[SoftwareModule]] or manually.
+Creating networks: [[ConceptNetworkCreation]].
 
 Neurons and synapses are addressable by index ([[SoftwareNeuronIndex]]) or label ([[SoftwareNeuronLabel]]).
 
