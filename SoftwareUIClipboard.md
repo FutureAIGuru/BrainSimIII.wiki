@@ -1,0 +1,2 @@
+> Chapter 7 describes how to use the clipboard to cut, copy, paste, etc. selected areas of a network. The key feature is to know that the clipboard content represents a network in its own right. If you store the content of the clipboard to a file, it is stored in a format identical to a full network. Not only can you then load the file back into the clipboard for inclusion into another network, but you can open the stored clipboard content directly, edit it, and save it again first.
+

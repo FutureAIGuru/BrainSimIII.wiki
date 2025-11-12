@@ -117,6 +117,7 @@ Welcome to the BrainSimIII wiki!
 - [[SoftwareProgrammingInterface]]
 - [[SoftwareSynapse]]
 - [[SoftwareUI]]
+- [[SoftwareUIClipboard]]
 - [[SoftwareUKS]]
 - [[SoftwareUKSContentExample]]
 - [[SoftwareUKSInheritance]]
