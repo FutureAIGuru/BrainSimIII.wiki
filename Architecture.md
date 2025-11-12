@@ -1,3 +1,5 @@
+**Macro**
+
 ![BlockDiagram1](img/BrainSimIII-Block-Diagram-2048x1152.webp)
 
 ![BlockDiagram2](img/Brain-Sim-diagram-2.webp)
@@ -9,3 +11,11 @@
 > Surrounding the UKS in the Brain Simulator 3 project are the modules that connect it to the outside world. This hub and spoke model means that every sense and every action use the same structure internally, the structure of the UKS graph. This architecture makes Brain Simulator 3 fundamentally different from most AI systems today. Instead of building separate models for language, vision, and robotics, each with their own isolated representations, this approach unifies them through a single graph structure.
 > 
 > * Source: 2025-09-09 AI’s Missing Piece： A Graph for Understanding
+
+**Micro**
+
+> The concept that an overall AGI network will be created from numerous instances drawn from a library of neural functionality is a key theory in the architecture of the system.
+> /It is a reasonable idea based on the knowledge that the brain contains many more neurons and synapses than could be explicitly described (or even initialized) in our DNA. Instead, it is likely that our DNA defines basic network structures and these structures grow and repeat within the brain as it develops.
+> 
+> * Source: Brain Simulator II: The Guide - Charles Simon
+> * Chapter 5: Networks ([[ConceptNetwork]])
