@@ -1,6 +1,6 @@
 Universal Knowledge Store (UKS)
 
-Basically a [[ConceptGraph]]. Additionaly posseses a set of [[SoftwareModule]]s ([[ConceptAgent]]) for extra functionality and usability.
+Basically a [[ConceptGraph]]. Additionally possesses a set of [[SoftwareModule]]s ([[ConceptAgent]]) for extra functionality and usability.
 
 The UKS is an abstraction layer: Implements the functionality of a Graph without building every [[ConceptGraphEdge]] or [[ConceptGraphNode]] from a [[SoftwareNeuron]], but from [[SoftwareUKSThing]] and [[SoftwareUKSRelationship]], which are [[ConceptCorticalColoumn]]s internally neuronally.
 
