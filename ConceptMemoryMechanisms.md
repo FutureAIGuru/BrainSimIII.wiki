@@ -50,7 +50,7 @@ The delay line requires one neuron per bit.
 > Transfers a spike directly from one neuron to the next (and so is a fixed time delay).
 > (A "delay line" can be thought of as a bucket-brigade where the incoming signal, “In,” is transferred down a chain of neurons.)
 
-![[img](Pasted_image_20251111231148.png)
+![img](img/Pasted_image_20251111231148.png)
 
 > The length of the delay-line limits the amount of memory. 
 > 
@@ -64,7 +64,7 @@ The delay line requires two neurons per bit.
 
 > The spike advances by one neuron every time the Step neuron fires and so can provide a variable amount of delay.
 
-![img](Pasted_image_20251111231207.png)
+![img](img/Pasted_image_20251111231207.png)
 
 ### Memory in Synapses
 
