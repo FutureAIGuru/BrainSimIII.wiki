@@ -28,6 +28,7 @@ Welcome to the BrainSimIII wiki!
 - [[ConceptCorticalColoumn]]
 - [[ConceptCorticalColoumnAsGraphNodes]]
 - [[ConceptForgetting]]
+- [[ConceptGoal]]
 - [[ConceptGraph]]
 - [[ConceptGraphAttributeRecall]]
 - [[ConceptGraphEdge]]
